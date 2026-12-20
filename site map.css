@@ -1,0 +1,1828 @@
+
+/* =====================================
+   01. COLOUR PALETTE
+===================================== */
+
+.sitemap-page {
+
+    --map-maroon: #381210;
+    --map-dark: #280d0c;
+    --map-light-maroon: #481c18;
+    --map-cream: #f2e5ca;
+    --map-beige: #e6d3b1;
+    --map-gold: #c4a16b;
+    --map-dark-gold: #986338;
+    --map-brown: #65432e;
+
+    margin: 0;
+
+    background-color: var(--map-maroon);
+    background-image: url("background.webp");
+    background-repeat: repeat;
+    background-size: 560px auto;
+
+    color: var(--map-cream);
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    line-height: 1.7;
+
+}
+
+.sitemap-page * {
+
+    box-sizing: border-box;
+
+}
+
+.sitemap-page a {
+
+    text-decoration: none;
+
+}
+
+.sitemap-page h1,
+.sitemap-page h2,
+.sitemap-page h3,
+.sitemap-page p {
+
+    margin-top: 0;
+
+}
+
+.sitemap-page section {
+
+    margin: 0;
+
+    background: transparent;
+
+    border: none;
+
+    padding: 0;
+
+}
+
+
+/* =====================================
+   02. NAVIGATION BAR
+===================================== */
+
+/* Main navbar design follows navbar.css */
+
+.map-navbar {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 20px 5%;
+
+    background: var(--map-dark);
+
+    border-bottom: 1px solid var(--map-gold);
+
+}
+
+.map-logo {
+
+    color: var(--map-cream);
+
+    font-size: 27px;
+
+    font-style: italic;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+
+}
+
+.map-nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+}
+
+.map-nav-links a {
+
+    color: var(--map-cream);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+}
+
+.map-nav-links a.active {
+
+    color: var(--map-gold);
+
+}
+
+
+/* =====================================
+   03. FLOATING STARS
+===================================== */
+
+.map-stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 0;
+
+}
+
+.map-stars span {
+
+    position: absolute;
+
+    color: var(--map-gold);
+
+    opacity: 0.35;
+
+    animation: mapTwinkle 5s ease-in-out infinite;
+
+}
+
+.map-stars span:nth-child(1) {
+
+    top: 18%;
+    left: 3%;
+    font-size: 26px;
+
+}
+
+.map-stars span:nth-child(2) {
+
+    top: 32%;
+    right: 4%;
+    font-size: 22px;
+    animation-delay: 1s;
+
+}
+
+.map-stars span:nth-child(3) {
+
+    top: 65%;
+    left: 4%;
+    font-size: 18px;
+    animation-delay: 2s;
+
+}
+
+.map-stars span:nth-child(4) {
+
+    bottom: 12%;
+    right: 3%;
+    font-size: 24px;
+    animation-delay: 3s;
+
+}
+
+.map-stars span:nth-child(5) {
+
+    bottom: 20%;
+    left: 8%;
+    font-size: 18px;
+    animation-delay: 1.5s;
+
+}
+
+.map-stars span:nth-child(6) {
+
+    top: 12%;
+    right: 18%;
+    font-size: 16px;
+    animation-delay: 2.5s;
+
+}
+
+@keyframes mapTwinkle {
+
+    0%, 100% {
+
+        opacity: 0.2;
+
+        transform: scale(0.9);
+
+    }
+
+    50% {
+
+        opacity: 0.8;
+
+        transform: scale(1.1);
+
+    }
+
+}
+
+
+/* =====================================
+   04. MAIN CONTENT
+===================================== */
+
+.sitemap-page .map-main {
+
+    position: relative;
+
+    z-index: 1;
+
+    width: 88%;
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 30px 0 65px;
+
+}
+
+
+/* =====================================
+   05. TOP NAVIGATION
+===================================== */
+
+.map-top-navigation {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+
+}
+
+.map-back-home {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 12px 24px;
+
+    background: #481717;
+
+    border: 1px solid var(--map-gold);
+
+    border-radius: 40px;
+
+    color: var(--map-cream);
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    transition: 0.3s ease;
+
+}
+
+.map-back-home:hover {
+
+    background: var(--map-gold);
+
+    color: var(--map-dark);
+
+}
+
+.map-page-label {
+
+    color: var(--map-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-align: right;
+
+}
+
+
+/* =====================================
+   06. HERO BANNER
+===================================== */
+
+.sitemap-page .map-hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 65px 35px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #602523,
+        #260b0c
+    );
+
+    border: 1px solid var(--map-gold);
+
+}
+
+.map-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 9px;
+
+    border: 1px solid #c4a16b66;
+
+    pointer-events: none;
+
+}
+
+.map-corner {
+
+    position: absolute;
+
+    color: var(--map-gold);
+
+    font-size: 28px;
+
+    animation: mapTwinkle 4s ease-in-out infinite;
+
+}
+
+.map-corner.top-left {
+
+    top: 20px;
+    left: 25px;
+
+}
+
+.map-corner.top-right {
+
+    top: 20px;
+    right: 25px;
+
+}
+
+.map-corner.bottom-left {
+
+    bottom: 20px;
+    left: 25px;
+
+}
+
+.map-corner.bottom-right {
+
+    bottom: 20px;
+    right: 25px;
+
+}
+
+.map-hero-decoration {
+
+    color: var(--map-gold);
+
+    font-size: 27px;
+
+    margin-bottom: 20px;
+
+    letter-spacing: 8px;
+
+}
+
+.map-eyebrow {
+
+    color: var(--map-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 0;
+
+}
+
+.map-hero h1 {
+
+    font-size: clamp(40px, 7vw, 90px);
+
+    font-weight: normal;
+
+    line-height: 1.15;
+
+    color: var(--map-cream);
+
+    margin: 20px 0;
+
+}
+
+.map-hero h1 em {
+
+    color: var(--map-gold);
+
+    font-weight: normal;
+
+}
+
+.map-hero-description {
+
+    max-width: 700px;
+
+    margin: 20px auto;
+
+    font-size: 19px;
+
+    font-style: italic;
+
+    color: var(--map-cream);
+
+}
+
+.map-ornament {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    color: var(--map-gold);
+
+    font-size: 19px;
+
+    margin: 25px auto;
+
+}
+
+.map-ornament span {
+
+    width: 90px;
+
+    height: 1px;
+
+    background: var(--map-gold);
+
+}
+
+.map-hero-small {
+
+    color: var(--map-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   07. DECORATIVE MARQUEE
+===================================== */
+
+.map-marquee {
+
+    overflow: hidden;
+
+    background: var(--map-gold);
+
+    color: var(--map-dark);
+
+    padding: 9px 15px;
+
+    margin: 22px 0 35px;
+
+}
+
+.map-marquee-track {
+
+    display: flex;
+
+    width: max-content;
+
+    animation: mapMarquee 28s linear infinite;
+
+}
+
+.map-marquee-track span {
+
+    flex-shrink: 0;
+
+    padding-right: 40px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+.map-marquee:hover .map-marquee-track {
+
+    animation-play-state: paused;
+
+}
+
+@keyframes mapMarquee {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(-50%);
+
+    }
+
+}
+
+
+/* =====================================
+   08. SECTION HEADINGS
+===================================== */
+
+.map-section-heading {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+.map-section-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--map-gold);
+
+    margin-bottom: 12px;
+
+}
+
+.map-section-heading h2 {
+
+    color: var(--map-cream);
+
+    font-size: clamp(35px, 5vw, 55px);
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    margin-bottom: 12px;
+
+}
+
+.map-section-heading .map-ornament {
+
+    margin: 15px auto;
+
+}
+
+.map-section-heading > p:last-child {
+
+    color: var(--map-beige);
+
+    font-size: 17px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   09. WEBSITE DIRECTORY
+===================================== */
+
+.sitemap-page .map-directory-section {
+
+    padding: 35px 0;
+
+}
+
+.map-directory {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 9px;
+
+    background: var(--map-cream);
+
+    border: 1px solid var(--map-gold);
+
+    box-shadow: 0 10px 30px #18040455;
+
+}
+
+.map-directory-inner {
+
+    padding: 35px;
+
+    border: 1px solid #b99a6d;
+
+    background: linear-gradient(
+        135deg,
+        #f7ebd3,
+        #f2e5ca,
+        #e9d6b6
+    );
+
+}
+
+
+/* =====================================
+   10. HOME CARD
+===================================== */
+
+.map-home-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 100%;
+
+    max-width: 300px;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+    background: var(--map-light-maroon);
+
+    color: var(--map-cream);
+
+    border: 1px solid var(--map-dark-gold);
+
+    outline: 1px solid var(--map-gold);
+
+    outline-offset: -6px;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+
+}
+
+.map-home-card:hover {
+
+    background: #602523;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 15px #38121033;
+
+}
+
+.map-home-icon {
+
+    font-size: 35px;
+
+    line-height: 1.2;
+
+    color: var(--map-gold);
+
+    margin-bottom: 8px;
+
+}
+
+.map-home-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: var(--map-gold);
+
+}
+
+.map-home-card h3 {
+
+    font-size: 30px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    margin: 5px 0;
+
+}
+
+.map-home-card p {
+
+    color: var(--map-beige);
+
+    font-size: 13px;
+
+    margin: 0;
+
+}
+
+
+/* =====================================
+   11. DECORATIVE CONNECTOR
+===================================== */
+
+.map-connector {
+
+    position: relative;
+
+    height: 45px;
+
+    width: 100%;
+
+}
+
+.map-connector::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 50%;
+
+    height: 23px;
+
+    width: 1px;
+
+    background: var(--map-dark-gold);
+
+}
+
+.map-connector::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 22px;
+
+    left: 12.5%;
+
+    right: 12.5%;
+
+    height: 1px;
+
+    background: var(--map-dark-gold);
+
+}
+
+.map-connector span {
+
+    position: absolute;
+
+    top: 23px;
+
+    left: 12.5%;
+
+    width: 1px;
+
+    height: 22px;
+
+    background: var(--map-dark-gold);
+
+    box-shadow: none;
+
+}
+
+
+/* =====================================
+   12. CATEGORY GRID
+===================================== */
+
+.map-category-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+.map-category {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 22px 18px;
+
+    background: var(--map-beige);
+
+    border: 1px solid #b99a6d;
+
+    color: var(--map-light-maroon);
+
+    transition: 0.3s ease;
+
+}
+
+.map-category::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: -23px;
+
+    height: 22px;
+
+    width: 1px;
+
+    background: var(--map-dark-gold);
+
+}
+
+.map-category:hover {
+
+    background: #edddbf;
+
+    box-shadow: 0 5px 15px #65432e15;
+
+}
+
+.map-category-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+
+}
+
+.map-category-top span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: var(--map-dark-gold);
+
+}
+
+.map-category-top b {
+
+    color: var(--map-dark-gold);
+
+    font-size: 27px;
+
+    font-weight: normal;
+
+    line-height: 1;
+
+}
+
+.map-category h3 {
+
+    font-size: 25px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+    color: var(--map-light-maroon);
+
+    margin-bottom: 15px;
+
+}
+
+.map-category-divider {
+
+    height: 1px;
+
+    background: #b99a6d;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* =====================================
+   13. DIRECTORY LINKS
+===================================== */
+
+.map-directory-link {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 8px;
+
+    color: var(--map-light-maroon);
+
+    font-size: 16px;
+
+    border-bottom: 1px solid #b99a6d66;
+
+    transition: 0.25s ease;
+
+}
+
+.map-directory-link:last-child {
+
+    border-bottom: none;
+
+}
+
+.map-directory-link span:last-child {
+
+    color: var(--map-dark-gold);
+
+    font-size: 15px;
+
+}
+
+.map-directory-link:hover {
+
+    background: var(--map-light-maroon);
+
+    color: var(--map-cream);
+
+    padding-left: 12px;
+
+}
+
+.map-directory-link:hover span:last-child {
+
+    color: var(--map-gold);
+
+}
+
+.map-directory-link:focus-visible {
+
+    outline: 2px solid var(--map-dark-gold);
+
+    outline-offset: 2px;
+
+}
+
+
+/* CURRENT PAGE INDICATOR */
+
+.map-directory-link.map-current {
+
+    background: var(--map-light-maroon);
+
+    color: var(--map-cream);
+
+    margin-top: 8px;
+
+    border: 1px solid var(--map-gold);
+
+}
+
+.map-current small {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    color: var(--map-gold);
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================
+   14. DIRECTORY ENDING
+===================================== */
+
+.map-directory-ending {
+
+    margin: 30px 0 0;
+
+    color: var(--map-dark-gold);
+
+    text-align: center;
+
+    font-size: 16px;
+
+    font-style: italic;
+
+}
+
+
+/* =====================================
+   15. CLOSING SECTION
+===================================== */
+
+.sitemap-page .map-closing {
+
+    max-width: 850px;
+
+    margin: 35px auto 45px;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+}
+
+.map-closing-star {
+
+    font-size: 35px;
+
+    color: var(--map-gold);
+
+    margin-bottom: 10px;
+
+}
+
+.map-closing h2 {
+
+    font-size: clamp(32px, 5vw, 50px);
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    color: var(--map-cream);
+
+    margin-bottom: 20px;
+
+}
+
+.map-closing-description {
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    font-size: 18px;
+
+    line-height: 1.9;
+
+    font-style: italic;
+
+    color: var(--map-beige);
+
+}
+
+
+/* =====================================
+   16. PREVIOUS AND NEXT CHAPTER
+===================================== */
+
+.map-page-navigation {
+
+    display: grid;
+
+    grid-template-columns: 1fr auto 1fr;
+
+    align-items: center;
+
+    gap: 25px;
+
+    max-width: 1250px;
+
+    margin: 20px auto 0;
+
+}
+
+.map-page-link {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    min-height: 110px;
+
+    padding: 22px 25px;
+
+    background: var(--map-light-maroon);
+
+    color: var(--map-cream);
+
+    border: 1px solid var(--map-gold);
+
+    transition: 0.3s ease;
+
+}
+
+.map-page-link span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--map-gold);
+
+}
+
+.map-page-link strong {
+
+    font-size: 25px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+}
+
+.map-page-link:hover {
+
+    background: var(--map-gold);
+
+    color: var(--map-dark);
+
+}
+
+.map-page-link:hover span {
+
+    color: var(--map-dark);
+
+}
+
+.map-next {
+
+    text-align: right;
+
+}
+
+.map-chapter-number {
+
+    color: var(--map-gold);
+
+    font-size: 14px;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================
+   17. FOOTER
+===================================== */
+
+.sitemap-page .map-footer {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    background: var(--map-dark);
+
+    border-top: 1px solid var(--map-gold);
+
+    padding: 42px 25px 45px;
+
+    color: var(--map-cream);
+
+}
+
+.map-footer-links {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+    font-size: 15px;
+
+    color: var(--map-gold);
+
+}
+
+.map-footer-links a {
+
+    color: var(--map-cream);
+
+    transition: 0.3s ease;
+
+}
+
+.map-footer-links a:hover {
+
+    color: var(--map-gold);
+
+}
+
+.map-footer h2 {
+
+    font-size: 36px;
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    margin: 15px 0;
+
+}
+
+.map-footer-tagline {
+
+    font-size: 22px;
+
+    font-style: italic;
+
+    margin-bottom: 20px;
+
+}
+
+.map-footer-course {
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+
+}
+
+.map-footer-author {
+
+    font-size: 18px;
+
+    margin-bottom: 18px;
+
+}
+
+.map-footer-copyright {
+
+    font-size: 17px;
+
+    color: var(--map-gold);
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   18. BACK TO TOP BUTTON
+===================================== */
+
+#map-back-to-top {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    z-index: 999;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 45px;
+
+    height: 45px;
+
+    padding: 0;
+
+    background: var(--map-light-maroon);
+
+    color: var(--map-gold);
+
+    border: 1px solid var(--map-gold);
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+#map-back-to-top:hover {
+
+    background: var(--map-gold);
+
+    color: var(--map-dark);
+
+}
+
+#map-back-to-top[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* =====================================
+   19. TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1050px) {
+
+    .sitemap-page .map-main {
+
+        width: 92%;
+
+    }
+
+    .map-category-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+
+    }
+
+    .map-category::before {
+
+        display: none;
+
+    }
+
+    .map-connector::after,
+    .map-connector span {
+
+        display: none;
+
+    }
+
+    .map-connector::before {
+
+        height: 100%;
+
+    }
+
+    .map-directory-inner {
+
+        padding: 28px;
+
+    }
+
+}
+
+
+/* =====================================
+   20. MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 700px) {
+
+    .sitemap-page .map-main {
+
+        padding-top: 20px;
+
+        padding-bottom: 40px;
+
+    }
+
+    .map-top-navigation {
+
+        margin-bottom: 20px;
+
+        gap: 10px;
+
+    }
+
+    .map-back-home {
+
+        font-size: 12px;
+
+        padding: 10px 15px;
+
+    }
+
+    .map-page-label {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .sitemap-page .map-hero {
+
+        padding: 55px 22px;
+
+    }
+
+    .map-hero h1 {
+
+        font-size: clamp(36px, 8vw, 55px);
+
+    }
+
+    .map-eyebrow {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .map-hero-description {
+
+        font-size: 16px;
+
+    }
+
+    .map-hero-small {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .map-corner {
+
+        font-size: 20px;
+
+    }
+
+    .map-corner.top-left,
+    .map-corner.bottom-left {
+
+        left: 15px;
+
+    }
+
+    .map-corner.top-right,
+    .map-corner.bottom-right {
+
+        right: 15px;
+
+    }
+
+    .map-ornament span {
+
+        width: 55px;
+
+    }
+
+    .map-directory-inner {
+
+        padding: 18px;
+
+    }
+
+    .map-category-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+    .map-category {
+
+        padding: 16px 12px;
+
+    }
+
+    .map-category h3 {
+
+        font-size: 21px;
+
+    }
+
+    .map-category-top span {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .map-directory-link {
+
+        font-size: 14px;
+
+        padding: 9px 5px;
+
+    }
+
+    .map-current {
+
+        flex-wrap: wrap;
+
+    }
+
+    .map-current small {
+
+        font-size: 8px;
+
+    }
+
+    .map-directory-ending {
+
+        font-size: 14px;
+
+    }
+
+    .map-closing-description {
+
+        font-size: 16px;
+
+    }
+
+    .map-page-navigation {
+
+        gap: 10px;
+
+    }
+
+    .map-page-link {
+
+        padding: 15px 12px;
+
+        min-height: 90px;
+
+    }
+
+    .map-page-link span {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .map-page-link strong {
+
+        font-size: 19px;
+
+    }
+
+    .map-chapter-number {
+
+        font-size: 11px;
+
+    }
+
+    .map-footer h2 {
+
+        font-size: 30px;
+
+    }
+
+    .map-footer-tagline {
+
+        font-size: 18px;
+
+    }
+
+    .map-footer-course {
+
+        font-size: 16px;
+
+    }
+
+    .map-footer-author,
+    .map-footer-copyright {
+
+        font-size: 14px;
+
+    }
+
+    #map-back-to-top {
+
+        right: 15px;
+
+        bottom: 15px;
+
+        width: 40px;
+
+        height: 40px;
+
+    }
+
+}
+
+
+/* =====================================
+   21. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .map-category-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .map-category {
+
+        padding: 20px;
+
+    }
+
+    .map-category h3 {
+
+        font-size: 24px;
+
+    }
+
+    .map-directory-link {
+
+        font-size: 16px;
+
+    }
+
+    .map-page-navigation {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .map-chapter-number {
+
+        grid-column: 1 / -1;
+
+        grid-row: 1;
+
+        margin-bottom: 8px;
+
+    }
+
+    .map-previous {
+
+        grid-column: 1;
+
+        grid-row: 2;
+
+    }
+
+    .map-next {
+
+        grid-column: 2;
+
+        grid-row: 2;
+
+    }
+
+}
+
+
+/* =====================================
+   22. REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sitemap-page *,
+    .sitemap-page *::before,
+    .sitemap-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+/* FIX PURPLE LINK FLASH */
+
+body header a:link,
+body header a:visited {
+    color: #f2e5ca;
+    text-decoration: none;
+}
+
+body header nav a:hover,
+body header nav a.active,
+body header nav a[aria-current="page"] {
+    color: #c4a16b;
+}
+/* FOOTER TAGLINE AND COPYRIGHT */
+
+body .simple-footer .simple-footer-tagline {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #f2e5ca;
+    margin: 0 0 20px;
+}
+
+body .simple-footer .simple-footer-copyright {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #c4a16b;
+    margin: 0;
+}
+/* REMOVE FLOATING BACK TO TOP BUTTONS */
+
+#backToTop,
+#back-to-top,
+#exp-back-to-top,
+#skills-back-to-top,
+#skill-back-to-top,
+#sk-back-to-top,
+#gal-back-to-top,
+#fav-back-to-top,
+button[aria-label="Back to top" i] {
+    display: none !important;
+}
+/* FIX SITE MAP FOOTER SPACING ONLY */
+
+body footer.simple-footer .simple-footer-links {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 20px !important;
+    margin-bottom: 25px !important;
+}
+
+body footer.simple-footer .simple-footer-links a {
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    color: #c4a16b !important;
+}
+
+body footer.simple-footer h2 {
+    margin: 0 0 20px !important;
+}
+
+body footer.simple-footer .simple-footer-tagline {
+    margin: 0 0 25px !important;
+}
+
+body footer.simple-footer .simple-footer-copyright {
+    margin: 0 !important;
+}

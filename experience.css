@@ -1,0 +1,2216 @@
+
+/* =========================================
+   EXPERIENCE PAGE
+========================================= */
+
+.experience-page {
+    --exp-maroon: #381210;
+    --exp-dark: #280d0c;
+    --exp-light-maroon: #501c19;
+    --exp-cream: #f2e5ca;
+    --exp-beige: #e6d3b1;
+    --exp-gold: #c4a16b;
+    --exp-brown: #65432e;
+    --exp-dark-gold: #986338;
+
+    margin: 0;
+    padding: 0;
+    background:
+        radial-gradient(
+            ellipse at top,
+            #58211e 0%,
+            #381210 45%,
+            #280d0c 100%
+        );
+
+    color: var(--exp-cream);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.experience-page *,
+.experience-page *::before,
+.experience-page *::after {
+    box-sizing: border-box;
+}
+
+.experience-page a {
+    text-decoration: none;
+}
+
+.experience-page button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.experience-page [hidden] {
+    display: none !important;
+}
+
+.experience-page h1,
+.experience-page h2,
+.experience-page h3,
+.experience-page h4 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.experience-page .exp-navbar {
+    width: 100%;
+    min-height: 78px;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: rgba(40, 13, 12, 0.96);
+    border-bottom: 1px solid var(--exp-gold);
+    position: relative;
+    z-index: 100;
+}
+
+.experience-page .exp-logo {
+    color: var(--exp-cream);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 29px;
+    font-weight: 600;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.experience-page .exp-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.experience-page .exp-nav-links a {
+    color: var(--exp-cream);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.experience-page .exp-nav-links a:hover,
+.experience-page .exp-nav-links a.active {
+    color: var(--exp-gold);
+}
+
+.experience-page .exp-nav-links a::after {
+    content: "";
+    width: 0;
+    height: 1px;
+    background: var(--exp-gold);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s;
+}
+
+.experience-page .exp-nav-links a:hover::after,
+.experience-page .exp-nav-links a.active::after {
+    width: 100%;
+}
+
+.experience-page .exp-menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--exp-gold);
+    font-size: 26px;
+}
+
+
+/* =========================================
+   FLOATING STARS AND DIAMONDS
+========================================= */
+
+.experience-page .exp-stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.experience-page .exp-stars span {
+    position: absolute;
+    color: var(--exp-gold);
+    opacity: 0.45;
+    font-size: 17px;
+    animation: expTwinkle 4s ease-in-out infinite;
+}
+
+.experience-page .exp-stars span:nth-child(1) {
+    top: 16%;
+    left: 5%;
+}
+
+.experience-page .exp-stars span:nth-child(2) {
+    top: 30%;
+    right: 6%;
+    animation-delay: 1s;
+}
+
+.experience-page .exp-stars span:nth-child(3) {
+    top: 52%;
+    left: 8%;
+    font-size: 23px;
+    animation-delay: 2s;
+}
+
+.experience-page .exp-stars span:nth-child(4) {
+    top: 70%;
+    right: 4%;
+    animation-delay: 0.5s;
+}
+
+.experience-page .exp-stars span:nth-child(5) {
+    top: 85%;
+    left: 4%;
+    animation-delay: 1.5s;
+}
+
+.experience-page .exp-stars span:nth-child(6) {
+    top: 12%;
+    right: 14%;
+    animation-delay: 2.5s;
+}
+
+.experience-page .exp-stars span:nth-child(7) {
+    top: 47%;
+    right: 9%;
+    font-size: 12px;
+    animation-delay: 3s;
+}
+
+.experience-page .exp-stars span:nth-child(8) {
+    top: 92%;
+    right: 12%;
+    animation-delay: 1.8s;
+}
+
+@keyframes expTwinkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: translateY(0) scale(0.85);
+    }
+
+    50% {
+        opacity: 0.85;
+        transform: translateY(-8px) scale(1.1);
+    }
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.experience-page .exp-main {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.experience-page .exp-back-home {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: fit-content;
+    padding: 10px 24px;
+    margin-bottom: 30px;
+
+    background: #481c18;
+    border: 1px solid #c4a16b;
+    border-radius: 50px;
+
+    color: #f2e5ca;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+
+/* =========================================
+   MAIN BANNER
+========================================= */
+
+.experience-page .exp-hero {
+    position: relative;
+    border: 1px solid var(--exp-gold);
+    outline: 1px solid rgba(196, 161, 107, 0.3);
+    outline-offset: -9px;
+    padding: 55px 30px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        rgba(90, 35, 30, 0.65),
+        rgba(40, 13, 12, 0.85)
+    );
+}
+
+.experience-page .exp-corner {
+    position: absolute;
+    font-size: 22px;
+    color: var(--exp-gold);
+}
+
+.experience-page .exp-corner.top-left {
+    top: 12px;
+    left: 15px;
+}
+
+.experience-page .exp-corner.top-right {
+    top: 12px;
+    right: 15px;
+}
+
+.experience-page .exp-corner.bottom-left {
+    bottom: 12px;
+    left: 15px;
+}
+
+.experience-page .exp-corner.bottom-right {
+    bottom: 12px;
+    right: 15px;
+}
+
+.experience-page .exp-hero-decoration {
+    color: var(--exp-gold);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.experience-page .exp-eyebrow {
+    color: var(--exp-gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin: 10px 0;
+}
+
+.experience-page .exp-hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 15px 0;
+    color: var(--exp-cream);
+}
+
+.experience-page .exp-hero h1 em {
+    color: var(--exp-gold);
+    font-weight: 500;
+}
+
+.experience-page .exp-hero-description {
+    max-width: 600px;
+    margin: 18px auto;
+    color: #e4d0b0;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.experience-page .exp-ornament {
+    color: var(--exp-gold);
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin: 15px 0 0;
+}
+
+
+/* =========================================
+   MARQUEE
+========================================= */
+
+.experience-page .exp-marquee {
+    margin: 24px 0 0;
+    background: var(--exp-gold);
+    color: var(--exp-maroon);
+    overflow: hidden;
+    padding: 12px 0;
+    border-top: 2px solid #e6c897;
+    border-bottom: 2px solid #a7824d;
+}
+
+.experience-page .exp-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: expMarquee 28s linear infinite;
+}
+
+.experience-page .exp-marquee-track span {
+    flex-shrink: 0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.experience-page .exp-marquee:hover .exp-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes expMarquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.experience-page .exp-section {
+    padding: 65px 0 10px;
+}
+
+.experience-page .exp-section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.experience-page .exp-section-heading > p:first-child {
+    font-size: 11px;
+    color: var(--exp-gold);
+    letter-spacing: 3px;
+    margin: 0 0 12px;
+}
+
+.experience-page .exp-section-heading h2 {
+    color: var(--exp-cream);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 0;
+}
+
+.experience-page .exp-section-heading h2 em {
+    color: var(--exp-gold);
+    font-weight: 500;
+}
+
+.experience-page .exp-section-description {
+    font-size: 13px;
+    color: #ddc7a7;
+    line-height: 1.7;
+    margin: 15px 0 0;
+}
+
+
+/* =========================================
+   INTERNSHIP CARD
+========================================= */
+
+.experience-page .exp-internship-card {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 28px;
+    background: var(--exp-cream);
+    color: var(--exp-brown);
+    border: 3px double var(--exp-gold);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.experience-page .exp-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 13px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #c5ab83;
+    color: var(--exp-dark-gold);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* INTERNSHIP IMAGE AND INFORMATION */
+
+.experience-page .exp-internship-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.experience-page .exp-internship-figure {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.experience-page .exp-internship-photo {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #b99a6d;
+    border-radius: 12px;
+    background: var(--exp-beige);
+    overflow: hidden;
+}
+
+.experience-page .exp-internship-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    transition: transform 0.5s ease;
+}
+
+.experience-page .exp-internship-figure figcaption {
+    color: var(--exp-dark-gold);
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-top: 12px;
+}
+
+.experience-page .exp-small-label {
+    color: var(--exp-dark-gold);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+.experience-page .exp-internship-info h3 {
+    color: var(--exp-maroon);
+    font-size: 34px;
+    line-height: 1.15;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+
+.experience-page .exp-gold-divider {
+    width: 100%;
+    height: 1px;
+    background: #b99a6d;
+    margin: 15px 0;
+}
+
+.experience-page .exp-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.experience-page .exp-info-list p {
+    color: var(--exp-brown);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.experience-page .exp-info-list strong {
+    color: var(--exp-maroon);
+    font-weight: 600;
+}
+
+
+/* INTERNSHIP DESCRIPTION */
+
+.experience-page .exp-internship-description {
+    margin-top: 25px;
+    padding: 20px 24px;
+    background: var(--exp-beige);
+    border: 1px solid #c5ab83;
+}
+
+.experience-page .exp-internship-description h4 {
+    color: var(--exp-maroon);
+    font-size: 26px;
+    font-weight: 600;
+    font-style: italic;
+    margin: 0 0 8px;
+}
+
+.experience-page .exp-internship-description p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--exp-brown);
+    margin: 0;
+}
+
+.experience-page .exp-card-bottom {
+    color: var(--exp-dark-gold);
+    border-top: 1px solid #c5ab83;
+    margin-top: 22px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   UNIVERSITY INVOLVEMENT
+========================================= */
+
+.experience-page .exp-activity-grid {
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.experience-page .exp-activity-card {
+    background: var(--exp-cream);
+    border: 3px double var(--exp-gold);
+    color: var(--exp-brown);
+    padding: 20px;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.experience-page .exp-activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(196, 161, 107, 0.2);
+}
+
+.experience-page .exp-activity-card .exp-card-top {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+}
+
+.experience-page .exp-activity-photo {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: var(--exp-beige);
+    border: 1px solid #b99a6d;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+.experience-page .exp-activity-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    transition: transform 0.5s ease;
+}
+
+.experience-page .exp-activity-content {
+    text-align: center;
+    padding: 20px 4px 0;
+}
+
+.experience-page .exp-activity-content h3 {
+    font-size: 30px;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--exp-maroon);
+    margin: 8px 0;
+}
+
+.experience-page .exp-activity-content > p:not(.exp-small-label) {
+    color: var(--exp-brown);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 12px 0;
+    min-height: 47px;
+}
+
+.experience-page .exp-extra-content {
+    background: var(--exp-beige);
+    border: 1px solid #c5ab83;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.experience-page .exp-extra-content p {
+    color: var(--exp-brown);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.experience-page .exp-read-more {
+    width: 100%;
+    background: var(--exp-maroon);
+    color: var(--exp-cream);
+    border: 1px solid var(--exp-maroon);
+    border-radius: 30px;
+    padding: 11px 20px;
+    font-size: 12px;
+    margin-top: 8px;
+    transition:
+        background 0.3s,
+        color 0.3s;
+}
+
+.experience-page .exp-read-more:hover {
+    background: var(--exp-gold);
+    color: var(--exp-maroon);
+    border-color: var(--exp-gold);
+}
+
+
+/* =========================================
+   IMAGE HOVER EFFECT
+========================================= */
+
+.experience-page .exp-image-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(40, 13, 12, 0.55);
+    color: var(--exp-cream);
+    font-size: 13px;
+    letter-spacing: 1px;
+    opacity: 0;
+    transition: opacity 0.35s;
+}
+
+.experience-page .exp-image-button:hover img {
+    transform: scale(1.06);
+}
+
+.experience-page .exp-image-button:hover .exp-image-overlay,
+.experience-page .exp-image-button:focus-visible .exp-image-overlay {
+    opacity: 1;
+}
+
+
+/* =========================================
+   PERSONAL DEVELOPMENT
+========================================= */
+
+.experience-page .exp-skills-grid {
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.experience-page .exp-skill-card {
+    position: relative;
+    background: rgba(80, 28, 25, 0.45);
+    border: 1px solid var(--exp-gold);
+    padding: 25px 18px;
+    text-align: center;
+    transition:
+        transform 0.3s,
+        background 0.3s,
+        box-shadow 0.3s;
+}
+
+.experience-page .exp-skill-card:hover {
+    transform: translateY(-4px);
+    background: #602622;
+    box-shadow: 0 0 18px rgba(196, 161, 107, 0.15);
+}
+
+.experience-page .exp-skill-number {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    color: var(--exp-gold);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.experience-page .exp-skill-icon {
+    display: block;
+    color: var(--exp-gold);
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.experience-page .exp-skill-card h3 {
+    color: var(--exp-cream);
+    font-size: 25px;
+    font-weight: 600;
+    margin: 5px 0 10px;
+}
+
+.experience-page .exp-skill-card p {
+    color: #ddc7a7;
+    font-size: 11px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =========================================
+   GALLERY BANNER
+========================================= */
+
+.experience-page .exp-gallery-banner {
+    max-width: 950px;
+    margin: 55px auto 35px;
+    padding: 25px 30px;
+    background: rgba(80, 28, 25, 0.65);
+    border: 1px solid var(--exp-gold);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.experience-page .exp-gallery-star {
+    color: var(--exp-gold);
+    font-size: 40px;
+}
+
+.experience-page .exp-gallery-banner .exp-small-label {
+    color: var(--exp-gold);
+    margin-bottom: 5px;
+}
+
+.experience-page .exp-gallery-banner h2 {
+    color: var(--exp-cream);
+    font-size: 34px;
+    font-weight: 500;
+    font-style: italic;
+    margin: 0 0 5px;
+}
+
+.experience-page .exp-gallery-banner p:not(.exp-small-label) {
+    color: #ddc7a7;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.experience-page .exp-gallery-button {
+    display: inline-block;
+    background: var(--exp-gold);
+    color: var(--exp-maroon);
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-left: auto;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.experience-page .exp-gallery-button:hover {
+    background: var(--exp-cream);
+}
+
+
+/* =========================================
+   PREVIOUS AND NEXT PAGE
+========================================= */
+
+.experience-page .exp-page-navigation {
+    max-width: 950px;
+    margin: 35px auto 50px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.experience-page .exp-page-link {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    border: 1px solid var(--exp-gold);
+    padding: 20px;
+    color: var(--exp-cream);
+    transition: background 0.3s;
+}
+
+.experience-page .exp-page-link:hover {
+    background: var(--exp-light-maroon);
+}
+
+.experience-page .exp-page-link span {
+    color: var(--exp-gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.experience-page .exp-page-link strong {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.experience-page .exp-next-page {
+    text-align: right;
+}
+
+.experience-page .exp-chapter-number {
+    text-align: center;
+    color: var(--exp-gold);
+}
+
+.experience-page .exp-chapter-number span {
+    font-size: 24px;
+}
+
+.experience-page .exp-chapter-number p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 5px 0;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.experience-page .exp-footer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    background: var(--exp-dark);
+    border-top: 1px solid var(--exp-gold);
+    padding: 30px 20px;
+}
+
+.experience-page .exp-footer div {
+    color: var(--exp-gold);
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.experience-page .exp-footer h3 {
+    font-size: 30px;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--exp-cream);
+    margin: 12px 0;
+}
+
+.experience-page .exp-footer p {
+    font-size: 10px;
+    color: #c7ad8a;
+    margin: 0;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   IMAGE POPUP
+========================================= */
+
+.experience-page .exp-image-modal {
+    width: min(900px, 90vw);
+    max-width: 90vw;
+    max-height: 90vh;
+    margin: auto;
+    padding: 45px 15px 15px;
+    background: var(--exp-dark);
+    border: 1px solid var(--exp-gold);
+    color: var(--exp-cream);
+    overflow: auto;
+    text-align: center;
+}
+
+.experience-page .exp-image-modal::backdrop {
+    background: rgba(20, 5, 5, 0.9);
+    backdrop-filter: blur(5px);
+}
+
+.experience-page #exp-modal-image {
+    width: auto;
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border: 1px solid var(--exp-gold);
+}
+
+.experience-page .exp-modal-close {
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    background: transparent;
+    color: var(--exp-gold);
+    border: none;
+    font-size: 34px;
+    line-height: 1;
+}
+
+.experience-page #exp-modal-caption {
+    font-size: 12px;
+    color: var(--exp-cream);
+    margin: 15px 0 5px;
+}
+
+
+/* =========================================
+   BACK TO TOP
+========================================= */
+
+.experience-page #exp-back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--exp-gold);
+    background: var(--exp-maroon);
+    color: var(--exp-gold);
+    font-size: 22px;
+    z-index: 90;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.3s;
+}
+
+.experience-page #exp-back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.experience-page #exp-back-to-top:hover {
+    background: var(--exp-gold);
+    color: var(--exp-maroon);
+}
+
+
+/* =========================================
+   SCROLL REVEAL ANIMATION
+========================================= */
+
+.experience-page.exp-js-ready .exp-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.experience-page.exp-js-ready .exp-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .experience-page .exp-menu-toggle {
+        display: block;
+    }
+
+    .experience-page .exp-nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--exp-dark);
+        border-bottom: 1px solid var(--exp-gold);
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .experience-page .exp-nav-links.open {
+        display: flex;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .experience-page .exp-main {
+        width: 92%;
+    }
+
+    .experience-page .exp-hero {
+        padding: 45px 20px;
+    }
+
+    .experience-page .exp-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .experience-page .exp-section {
+        padding-top: 45px;
+    }
+
+    .experience-page .exp-internship-card {
+        padding: 20px;
+    }
+
+    .experience-page .exp-internship-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .experience-page .exp-internship-figure {
+        max-width: 360px;
+    }
+
+    .experience-page .exp-internship-info h3 {
+        font-size: 30px;
+    }
+
+    .experience-page .exp-activity-grid {
+        gap: 15px;
+    }
+
+    .experience-page .exp-activity-card {
+        padding: 14px;
+    }
+
+    .experience-page .exp-activity-content h3 {
+        font-size: 26px;
+    }
+
+    .experience-page .exp-skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .experience-page .exp-gallery-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .experience-page .exp-gallery-button {
+        margin-left: 0;
+    }
+
+    .experience-page .exp-page-navigation {
+        gap: 10px;
+    }
+
+    .experience-page .exp-page-link {
+        padding: 15px;
+    }
+
+    .experience-page .exp-page-link strong {
+        font-size: 21px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .experience-page .exp-activity-grid {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .experience-page .exp-card-top {
+        font-size: 8px;
+        letter-spacing: 0.7px;
+    }
+
+    .experience-page .exp-internship-description {
+        padding: 15px;
+    }
+
+    .experience-page .exp-skill-card {
+        padding: 20px 12px;
+    }
+
+    .experience-page .exp-skill-card h3 {
+        font-size: 21px;
+    }
+
+    .experience-page .exp-page-link span {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .experience-page .exp-page-link strong {
+        font-size: 18px;
+    }
+
+    .experience-page .exp-chapter-number p {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .experience-page *,
+    .experience-page *::before,
+    .experience-page *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .experience-page.exp-js-ready .exp-reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   UPDATED EXPERIENCES & INVOLVEMENT
+========================================= */
+
+.experience-page .exp-activity-grid {
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.experience-page .exp-activity-card {
+    min-width: 0;
+}
+
+.experience-page .exp-activity-content h3 {
+    font-size: 30px;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--exp-maroon);
+    margin: 8px 0;
+}
+
+
+/* =========================================
+   VIEW EXPERIENCES BUTTON
+========================================= */
+
+.experience-page .exp-read-more {
+    width: 100%;
+    padding: 12px 18px;
+    background: var(--exp-maroon);
+    color: var(--exp-cream);
+    border: 1px solid var(--exp-maroon);
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.experience-page .exp-read-more:hover {
+    background: var(--exp-gold);
+    color: var(--exp-maroon);
+    border-color: var(--exp-gold);
+}
+
+.experience-page .exp-read-more[aria-expanded="true"] {
+    background: var(--exp-gold);
+    color: var(--exp-maroon);
+    border-color: #b99a6d;
+}
+
+
+/* =========================================
+   EXPANDED EXPERIENCE CONTENT
+========================================= */
+
+.experience-page .exp-extra-content {
+    margin: 20px 0 0;
+    padding: 15px 12px;
+    background: var(--exp-beige);
+    border: 1px solid #c5ab83;
+    overflow: hidden;
+}
+
+.experience-page .exp-extra-content[hidden] {
+    display: none !important;
+}
+
+.experience-page .exp-extra-content:not([hidden]) {
+    animation: expOpenContent 0.4s ease;
+}
+
+@keyframes expOpenContent {
+
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.experience-page .exp-extra-heading {
+    color: var(--exp-maroon);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #b99a6d;
+}
+
+
+/* =========================================
+   ADDITIONAL EXPERIENCE GRID
+========================================= */
+
+.experience-page .exp-memory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+}
+
+.experience-page .exp-memory-card {
+    min-width: 0;
+    background: #f7ecd7;
+    border: 1px solid #c5ab83;
+    padding: 8px;
+    text-align: left;
+    transition: box-shadow 0.3s ease;
+}
+
+.experience-page .exp-memory-card:hover {
+    box-shadow: 0 4px 12px rgba(101, 67, 46, 0.15);
+}
+
+
+/* =========================================
+   ADDITIONAL EXPERIENCE PHOTOS
+========================================= */
+
+.experience-page .exp-memory-photo {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #d6c0a1;
+    border: 1px solid #b99a6d;
+    border-radius: 5px;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+.experience-page .exp-memory-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    transition: transform 0.5s ease;
+}
+
+.experience-page .exp-memory-photo .exp-image-overlay {
+    font-size: 10px;
+    letter-spacing: 0;
+}
+
+
+/* =========================================
+   ADDITIONAL EXPERIENCE INFORMATION
+========================================= */
+
+.experience-page .exp-memory-content {
+    padding: 12px 3px 5px;
+}
+
+.experience-page .exp-memory-year {
+    display: block;
+    color: var(--exp-dark-gold);
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.experience-page .exp-memory-content h5 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--exp-maroon);
+    line-height: 1.15;
+    margin: 0 0 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #c5ab83;
+    overflow-wrap: anywhere;
+}
+
+.experience-page .exp-memory-content p {
+    color: var(--exp-brown);
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .experience-page .exp-activity-grid {
+        gap: 15px;
+    }
+
+    .experience-page .exp-memory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-page .exp-memory-content h5 {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .experience-page .exp-activity-grid {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .experience-page .exp-memory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .experience-page .exp-extra-content {
+        padding: 12px 8px;
+    }
+
+    .experience-page .exp-memory-card {
+        padding: 6px;
+    }
+
+    .experience-page .exp-memory-content h5 {
+        font-size: 18px;
+    }
+
+    .experience-page .exp-memory-content p {
+        font-size: 10px;
+    }
+
+}
+
+@media (max-width: 340px) {
+
+    .experience-page .exp-memory-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .experience-page .exp-extra-content:not([hidden]) {
+        animation: none;
+    }
+
+}
+
+
+/* =========================================
+   BACK TO HOME — CONSISTENT DESIGN
+========================================= */
+
+.experience-page .exp-back-home {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: fit-content;
+    padding: 13px 28px;
+    margin-bottom: 35px;
+
+    background: #481c18;
+    border: 1px solid #c4a16b;
+    border-radius: 50px;
+
+    color: #f2e5ca;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.7;
+
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.experience-page .exp-back-home:hover {
+    background: #c4a16b;
+    color: #381210;
+    transform: translateX(-4px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .experience-page .exp-back-home {
+        font-size: 18px;
+        padding: 10px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .experience-page .exp-back-home {
+        font-size: 16px;
+        padding: 9px 13px;
+        gap: 7px;
+    }
+}
+
+/* ========================================
+   UPDATED PREVIOUS & NEXT CHAPTER
+======================================== */
+
+.experience-page .exp-page-navigation {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 28px;
+    max-width: 1250px;
+    margin: 40px auto 60px;
+}
+
+.experience-page .exp-page-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    min-height: 110px;
+    padding: 22px 26px;
+    background: #481c18;
+    border: 1px solid #c4a16b;
+    border-radius: 0;
+    color: #f2e5ca;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.experience-page .exp-page-link span {
+    color: #c4a16b;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.experience-page .exp-page-link strong {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 29px;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.experience-page .exp-next-page {
+    text-align: right;
+    align-items: flex-end;
+}
+
+.experience-page .exp-page-link:hover {
+    background: #c4a16b;
+    color: #381210;
+    transform: translateY(-4px);
+}
+
+.experience-page .exp-page-link:hover span,
+.experience-page .exp-page-link:hover strong {
+    color: #381210;
+}
+
+.experience-page .exp-chapter-number {
+    color: #c4a16b;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   UPDATED FOOTER
+======================================== */
+
+.experience-page .exp-footer {
+    position: relative;
+    width: 100%;
+    padding: 42px 25px 45px;
+    background: #280d0c;
+    border-top: 1px solid #c4a16b;
+    color: #f2e5ca;
+    text-align: center;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+
+/* FOOTER NAVIGATION */
+
+.experience-page .exp-footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.experience-page .exp-footer-links a {
+    color: #c4a16b;
+    font-size: 17px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.experience-page .exp-footer-links a:hover {
+    color: #f2e5ca;
+    text-decoration: underline;
+}
+
+.experience-page .exp-footer-links span {
+    color: #c4a16b;
+    font-size: 18px;
+}
+
+
+/* FOOTER TITLE */
+
+.experience-page .exp-footer h2 {
+    margin: 0 0 20px;
+    color: #f2e5ca;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+
+/* TAGLINE */
+
+.experience-page .exp-footer .exp-footer-tagline {
+    margin: 0 0 20px;
+    color: #f2e5ca;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+
+/* COURSE INFORMATION */
+
+.experience-page .exp-footer .exp-footer-course {
+    margin: 0 0 22px;
+    color: #f2e5ca;
+    font-size: 21px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+
+/* AUTHOR */
+
+.experience-page .exp-footer .exp-footer-author {
+    margin: 0 0 30px;
+    color: #e6d3b1;
+    font-size: 18px;
+    font-style: normal;
+}
+
+
+/* COPYRIGHT */
+
+.experience-page .exp-footer .exp-footer-copyright {
+    margin: 0;
+    color: #e6d3b1;
+    font-size: 17px;
+    font-style: normal;
+}
+
+
+/* ========================================
+   RESPONSIVE FOOTER
+======================================== */
+
+@media (max-width: 768px) {
+
+    .experience-page .exp-page-navigation {
+        gap: 10px;
+        margin: 30px auto 40px;
+    }
+
+    .experience-page .exp-page-link {
+        min-height: 90px;
+        padding: 15px 10px;
+    }
+
+    .experience-page .exp-page-link span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .experience-page .exp-page-link strong {
+        font-size: 21px;
+    }
+
+    .experience-page .exp-chapter-number {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .experience-page .exp-footer {
+        padding: 35px 20px;
+    }
+
+    .experience-page .exp-footer-links {
+        gap: 15px;
+    }
+
+    .experience-page .exp-footer-links a {
+        font-size: 15px;
+    }
+
+    .experience-page .exp-footer h2 {
+        font-size: 30px;
+    }
+
+    .experience-page .exp-footer .exp-footer-tagline {
+        font-size: 19px;
+    }
+
+    .experience-page .exp-footer .exp-footer-course {
+        font-size: 18px;
+    }
+
+    .experience-page .exp-footer .exp-footer-author,
+    .experience-page .exp-footer .exp-footer-copyright {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   EXPERIENCE BANNER — FAMILY STANDARD
+========================================= */
+.experience-page .exp-main {
+    width: 88%;
+    max-width: 1300px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.experience-page .exp-back-home {
+    padding: 12px 24px;
+    margin-bottom: 30px;
+    background: #481717;
+    border-radius: 40px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: normal;
+    gap: 8px;
+}
+
+.experience-page .exp-hero {
+    padding: 65px 35px;
+    min-height: 485px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at center, #602523, #260b0c);
+    outline: 1px solid #c4a16b66;
+    outline-offset: -10px;
+}
+
+.experience-page .exp-hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(40px, 7vw, 90px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+.experience-page .exp-hero h1 em { font-weight: normal; }
+.experience-page .exp-hero-decoration {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+.experience-page .exp-eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+.experience-page .exp-hero-description {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-style: italic;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: normal;
+}
+.experience-page .exp-hero .exp-ornament {
+    font-size: 19px;
+    margin: 25px auto;
+}
+.experience-page .exp-corner { font-size: 28px; }
+.experience-page .exp-corner.top-left { top: 20px; left: 25px; }
+.experience-page .exp-corner.top-right { top: 20px; right: 25px; }
+.experience-page .exp-corner.bottom-left { bottom: 20px; left: 25px; }
+.experience-page .exp-corner.bottom-right { bottom: 20px; right: 25px; }
+.experience-page .exp-marquee { margin-top: 22px; }
+
+@media (max-width: 1050px) {
+    .experience-page .exp-main { width: 92%; }
+}
+@media (max-width: 700px) {
+    .experience-page .exp-main { padding-top: 20px; }
+    .experience-page .exp-hero { padding: 55px 22px; min-height: 0; }
+    .experience-page .exp-eyebrow { font-size: 9px; letter-spacing: 2px; }
+}
+
+/* =====================================
+   EXPERIENCE COLLECTION NUMBER
+===================================== */
+
+.experience-page .exp-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+
+.experience-page .exp-collection-number {
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #c4a16b;
+    text-align: right;
+    margin-bottom: 35px;
+}
+
+@media (max-width: 600px) {
+
+    .experience-page .exp-collection-number {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* =====================================
+   EXPERIENCE BANNER SIZE ADJUSTMENT
+===================================== */
+
+.experience-page .exp-hero {
+    min-height: 0;
+    height: auto;
+    padding: 45px 30px;
+}
+
+.experience-page .exp-hero h1 {
+    font-size: clamp(36px, 5vw, 68px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.experience-page .exp-hero-decoration {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.experience-page .exp-hero .exp-eyebrow {
+    margin: 15px 0;
+}
+
+.experience-page .exp-hero-description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 20px auto;
+}
+
+.experience-page .exp-hero .exp-ornament {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .experience-page .exp-hero {
+        padding: 35px 20px;
+    }
+
+    .experience-page .exp-hero h1 {
+        font-size: 38px;
+    }
+
+    .experience-page .exp-hero-description {
+        font-size: 15px;
+    }
+
+}
+/* CHAPTER NUMBER SIZE FIX */
+
+.experience-page .exp-chapter-number,
+.experience-page .exp-chapter-number p {
+    font-family: Georgia, serif !important;
+    font-size: 16px !important;
+    font-weight: 400;
+    letter-spacing: 0 !important;
+    color: #c4a16b;
+    text-align: center;
+    white-space: nowrap;
+    margin: 0;
+}
+/* FOOTER TAGLINE AND COPYRIGHT */
+
+body .simple-footer .simple-footer-tagline {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #f2e5ca;
+    margin: 0 0 20px;
+}
+
+body .simple-footer .simple-footer-copyright {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #c4a16b;
+    margin: 0;
+}
+
+/* REMOVE FLOATING BACK TO TOP BUTTONS */
+
+#backToTop,
+#back-to-top,
+#exp-back-to-top,
+#skills-back-to-top,
+#skill-back-to-top,
+#sk-back-to-top,
+#gal-back-to-top,
+#fav-back-to-top,
+button[aria-label="Back to top" i] {
+    display: none !important;
+}
+/* FIX EXPERIENCE FOOTER NAVIGATION ONLY */
+
+html body footer.simple-footer .simple-footer-links {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 20px !important;
+    margin-bottom: 25px !important;
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    color: #c4a16b !important;
+}
+
+html body footer.simple-footer .simple-footer-links a,
+html body footer.simple-footer .simple-footer-links a:visited {
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    color: #c4a16b !important;
+    text-decoration: none !important;
+    letter-spacing: 0 !important;
+}
+
+html body footer.simple-footer .simple-footer-links span {
+    color: #c4a16b !important;
+}
+
+html body footer.simple-footer .simple-footer-links a:hover {
+    color: #f2e5ca !important;
+}
+/* =====================================
+   EXPERIENCES THAT SHAPE ME
+===================================== */
+
+.exp-stories {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1250px;
+    margin: 45px auto;
+    padding: 55px 35px;
+    background: #35100e;
+    border: 1px solid #a7824c;
+}
+
+
+/* SECTION HEADING */
+
+.exp-stories-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.exp-stories-label {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #c4a16b;
+    margin: 0 0 20px;
+}
+
+.exp-stories-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: normal;
+    font-style: italic;
+    color: #f2e5ca;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.exp-stories-divider {
+    color: #c4a16b;
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.exp-stories-description {
+    max-width: 750px;
+    margin: 20px auto 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #f2e5ca;
+}
+
+
+/* TWO STORY CARDS */
+
+.exp-stories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1050px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+
+/* CREAM CARD */
+
+.exp-story-card {
+    position: relative;
+    box-sizing: border-box;
+    background: #f2e5ca;
+    border: 1px solid #c4a16b;
+    padding: 40px 35px 30px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* INNER BORDER */
+
+.exp-story-card::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(167, 130, 76, 0.35);
+    pointer-events: none;
+}
+
+
+/* CHAPTER LABEL */
+
+.exp-story-label {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #986338;
+    margin-bottom: 15px;
+}
+
+
+/* QUOTATION MARK */
+
+.exp-story-quotation {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1;
+    color: #b58e61;
+    margin-bottom: 20px;
+}
+
+
+/* CARD TITLE */
+
+.exp-story-card h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(23px, 2.5vw, 34px);
+    font-weight: normal;
+    font-style: italic;
+    color: #481c18;
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+/* CARD DIVIDER */
+
+.exp-story-divider {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #b58e61;
+    margin: 20px 0 25px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.exp-story-card p {
+    font-size: 14px;
+    line-height: 2;
+    color: #65432e;
+    margin: 0;
+    flex: 1;
+}
+
+
+/* BOTTOM DIAMOND */
+
+.exp-story-star {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #986338;
+    margin-top: 35px;
+}
+
+
+/* =====================================
+   EXPERIENCE CLOSING MESSAGE
+===================================== */
+
+.exp-stories-ending {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1250px;
+    margin: 25px auto 40px;
+    padding: 45px 30px;
+    background: #35100e;
+    border: 1px solid #a7824c;
+    text-align: center;
+}
+
+.exp-ending-diamond {
+    font-size: 30px;
+    color: #c4a16b;
+    margin-bottom: 20px;
+}
+
+.exp-stories-ending h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: normal;
+    font-style: italic;
+    color: #f2e5ca;
+    margin: 0 0 20px;
+}
+
+.exp-stories-ending p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #f2e5ca;
+    margin: 0 auto;
+    max-width: 700px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 700px) {
+
+    .exp-stories {
+        padding: 35px 18px;
+    }
+
+    .exp-stories-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .exp-story-card {
+        padding: 35px 25px;
+    }
+
+    .exp-stories-ending {
+        padding: 35px 20px;
+    }
+
+}

@@ -1,0 +1,3255 @@
+
+/* =====================================
+   01. EDUCATION COLOUR PALETTE
+===================================== */
+
+.education-page {
+
+    --edu-maroon: #381210;
+    --edu-dark: #260b0c;
+    --edu-wine: #521e20;
+    --edu-cream: #f2e5ca;
+    --edu-light: #fff7e7;
+    --edu-gold: #c4a16b;
+    --edu-muted: #a37a4c;
+    --edu-ink: #481c18;
+
+    margin: 0;
+
+    background-color: var(--edu-maroon);
+
+    color: var(--edu-cream);
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    overflow-x: hidden;
+
+}
+
+.education-page * {
+
+    box-sizing: border-box;
+
+}
+
+.education-page .education-main {
+
+    width: 88%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 30px 0 55px;
+
+}
+
+/* =====================================
+   02. NAVIGATION BAR
+===================================== */
+
+.education-page nav a.active {
+
+    color: var(--edu-gold);
+
+    text-decoration: underline;
+
+    text-underline-offset: 6px;
+
+}
+
+/* =====================================
+   03. BACK TO HOME
+===================================== */
+
+.edu-top-navigation {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+.edu-back-home {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 12px 24px;
+
+    border: 1px solid var(--edu-gold);
+
+    border-radius: 40px;
+
+    background: #481717;
+
+    color: var(--edu-cream);
+
+    font-size: 14px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+.edu-back-home:hover {
+
+    background: var(--edu-gold);
+
+    color: var(--edu-dark);
+
+    transform: translateX(-5px);
+
+}
+
+.edu-page-number {
+
+    color: var(--edu-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+/* =====================================
+   04. EDUCATION BANNER
+===================================== */
+
+.education-page .edu-banner {
+
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 45px 30px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #602523,
+        #260b0c
+    );
+
+    border: 1px solid var(--edu-gold);
+
+}
+
+.edu-banner::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 9px;
+
+    border: 1px solid #c4a16b66;
+
+    pointer-events: none;
+
+}
+
+.edu-corner {
+
+    position: absolute;
+
+    color: var(--edu-gold);
+
+    font-size: 25px;
+
+    animation: eduTwinkle 4s infinite;
+
+}
+
+.edu-top-left {
+
+    top: 18px;
+
+    left: 23px;
+
+}
+
+.edu-top-right {
+
+    top: 18px;
+
+    right: 23px;
+
+    animation-delay: 1s;
+
+}
+
+.edu-bottom-left {
+
+    bottom: 18px;
+
+    left: 23px;
+
+    animation-delay: 2s;
+
+}
+
+.edu-bottom-right {
+
+    bottom: 18px;
+
+    right: 23px;
+
+    animation-delay: 3s;
+
+}
+
+.edu-banner-decoration {
+
+    color: var(--edu-gold);
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+
+    animation: eduFloat 4s infinite;
+
+}
+
+.edu-eyebrow {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--edu-gold);
+
+    text-transform: uppercase;
+
+}
+
+.education-page .edu-banner h1 {
+
+    font-size: clamp(36px, 6vw, 75px);
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    line-height: 1.15;
+
+    color: var(--edu-cream);
+
+    margin: 15px 0;
+
+}
+
+.edu-banner h1 em {
+
+    color: var(--edu-gold);
+
+}
+
+.edu-banner-description {
+
+    max-width: 650px;
+
+    margin: 15px auto;
+
+    color: #e4d0b0;
+
+    font-size: 17px;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+}
+
+.edu-ornament {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 15px;
+
+    color: var(--edu-gold);
+
+    font-size: 18px;
+
+    margin: 20px auto;
+
+}
+
+.edu-ornament span {
+
+    display: block;
+
+    width: 80px;
+
+    height: 1px;
+
+    background: var(--edu-gold);
+
+}
+
+.edu-banner-small {
+
+    color: #c9ae89;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 0;
+
+}
+
+/* =====================================
+   05. MOVING MARQUEE
+===================================== */
+
+.edu-ribbon {
+
+    background: var(--edu-gold);
+
+    color: var(--edu-dark);
+
+    padding: 9px 15px;
+
+    margin: 20px 0 45px;
+
+    font-size: 14px;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    border-top: 1px solid #ead6ad;
+
+    border-bottom: 1px solid #ead6ad;
+
+}
+
+.edu-ribbon marquee {
+
+    display: block;
+
+}
+
+/* =====================================
+   06. SECTION HEADINGS
+===================================== */
+
+.edu-section-heading {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+.education-page .edu-section-heading h2 {
+
+    font-size: clamp(30px, 4.5vw, 48px);
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.2;
+
+    color: var(--edu-cream);
+
+    margin: 15px 0;
+
+}
+
+.edu-section-heading h2 em {
+
+    color: var(--edu-gold);
+
+}
+
+.edu-section-heading > p:not(.edu-eyebrow) {
+
+    max-width: 650px;
+
+    margin: 12px auto;
+
+    color: #e4d0b0;
+
+    font-size: 16px;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+}
+
+/* =====================================
+   07. EDUCATION TIMELINE
+===================================== */
+
+.education-page .edu-background-section {
+
+    margin: 45px 0 60px;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+}
+
+.edu-timeline {
+
+    position: relative;
+
+    max-width: 1050px;
+
+    margin: 30px auto 0;
+
+}
+
+/* CENTRAL GOLD LINE */
+
+.edu-timeline::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    bottom: 0;
+
+    left: 50%;
+
+    width: 1px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #c4a16b 8%,
+        #c4a16b 92%,
+        transparent
+    );
+
+    transform: translateX(-50%);
+
+}
+
+.edu-timeline-item {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        60px
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    position: relative;
+
+    margin-bottom: 35px;
+
+}
+
+/* LEFT SIDE CARD */
+
+.edu-left .edu-timeline-card {
+
+    grid-column: 1;
+
+    grid-row: 1;
+
+}
+
+.edu-left .edu-timeline-date {
+
+    grid-column: 3;
+
+    grid-row: 1;
+
+    text-align: left;
+
+    align-items: flex-start;
+
+    padding-left: 25px;
+
+}
+
+/* RIGHT SIDE CARD */
+
+.edu-right .edu-timeline-card {
+
+    grid-column: 3;
+
+    grid-row: 1;
+
+}
+
+.edu-right .edu-timeline-date {
+
+    grid-column: 1;
+
+    grid-row: 1;
+
+    text-align: right;
+
+    align-items: flex-end;
+
+    padding-right: 25px;
+
+}
+
+/* =====================================
+   08. TIMELINE DIAMONDS
+===================================== */
+
+.edu-timeline-dot {
+
+    grid-column: 2;
+
+    grid-row: 1;
+
+    position: relative;
+
+    z-index: 3;
+
+    justify-self: center;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 34px;
+
+    height: 34px;
+
+    border: 1px solid var(--edu-gold);
+
+    border-radius: 50%;
+
+    background: var(--edu-maroon);
+
+    color: var(--edu-gold);
+
+    font-size: 17px;
+
+    animation: eduDiamondGlow 3s infinite;
+
+}
+
+.edu-timeline-end {
+
+    text-align: center;
+
+    color: var(--edu-gold);
+
+    font-size: 25px;
+
+    margin-top: -20px;
+
+}
+
+/* =====================================
+   09. TIMELINE DATE DECORATION
+===================================== */
+
+.edu-timeline-date {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+.edu-stage-number {
+
+    font-size: 65px;
+
+    font-style: italic;
+
+    line-height: 1;
+
+    color: var(--edu-gold);
+
+    opacity: 0.75;
+
+}
+
+.edu-stage-year {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    color: var(--edu-gold);
+
+}
+
+.edu-stage-name {
+
+    font-size: 21px;
+
+    font-style: italic;
+
+    color: var(--edu-cream);
+
+}
+
+.edu-stage-decoration {
+
+    color: var(--edu-gold);
+
+    font-size: 15px;
+
+}
+
+.edu-current-badge {
+
+    display: inline-block;
+
+    padding: 8px 12px;
+
+    border: 1px solid var(--edu-gold);
+
+    background: #c4a16b15;
+
+    color: var(--edu-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+/* =====================================
+   10. TIMELINE ACADEMIC CARDS
+===================================== */
+
+.edu-timeline-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 16px;
+
+    background: var(--edu-cream);
+
+    color: var(--edu-ink);
+
+    border: 5px double var(--edu-gold);
+
+    box-shadow: 0 10px 30px #00000035;
+
+    transition: transform 0.35s,
+                box-shadow 0.35s;
+
+}
+
+.edu-timeline-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 30px #c4a16b30;
+
+}
+
+/* SMALL CONNECTING LINES */
+
+.edu-left .edu-timeline-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+
+    right: -30px;
+
+    width: 25px;
+
+    height: 1px;
+
+    background: var(--edu-gold);
+
+}
+
+.edu-right .edu-timeline-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+
+    left: -30px;
+
+    width: 25px;
+
+    height: 1px;
+
+    background: var(--edu-gold);
+
+}
+
+.edu-record-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+}
+
+.edu-record-top span:last-child {
+
+    font-size: 18px;
+
+    animation: eduTwinkle 3s infinite;
+
+}
+
+/* =====================================
+   11. SCHOOL PHOTOGRAPHS
+===================================== */
+
+.edu-photo-button {
+
+    display: block;
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: zoom-in;
+
+    overflow: hidden;
+
+    font: inherit;
+
+}
+
+.edu-photo-button:focus-visible {
+
+    outline: 3px solid #986338;
+
+    outline-offset: 4px;
+
+}
+
+.edu-school-photo {
+
+    background: #d8c2a0;
+
+    border: 1px solid #b99a6d;
+
+}
+
+.edu-school-photo img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 0;
+
+    transition: transform 0.5s;
+
+}
+
+.edu-school-photo:hover img {
+
+    transform: scale(1.06);
+
+}
+
+.edu-photo-overlay {
+
+    position: absolute;
+
+    bottom: 10px;
+
+    right: 10px;
+
+    padding: 8px 12px;
+
+    background: #260b0cdd;
+
+    border: 1px solid var(--edu-gold);
+
+    color: var(--edu-cream);
+
+    font-size: 11px;
+
+    opacity: 0;
+
+    transition: opacity 0.3s;
+
+}
+
+.edu-school-photo:hover .edu-photo-overlay,
+.edu-school-photo:focus-visible .edu-photo-overlay {
+
+    opacity: 1;
+
+}
+
+/* =====================================
+   12. ACADEMIC RECORD CONTENT
+===================================== */
+
+.edu-record-content {
+
+    padding: 15px 5px 5px;
+
+}
+
+.edu-record-label {
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin: 5px 0;
+
+}
+
+.education-page .edu-record-content h3 {
+
+    font-size: 29px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    color: var(--edu-ink);
+
+    margin: 8px 0;
+
+}
+
+.edu-school-name {
+
+    color: #795139;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    margin: 8px 0;
+
+}
+
+.edu-record-divider {
+
+    height: 1px;
+
+    background: #b99a6d;
+
+    margin: 14px 0;
+
+}
+
+.edu-record-details {
+
+    padding: 10px 12px;
+
+    background: #e6d3b1;
+
+    border: 1px solid #c5ab83;
+
+}
+
+.edu-record-details p {
+
+    font-size: 13px;
+
+    color: #59372a;
+
+    line-height: 1.6;
+
+    margin: 5px 0;
+
+}
+
+.edu-record-description {
+
+    font-size: 14px;
+
+    color: #65432e;
+
+    line-height: 1.7;
+
+    margin: 15px 0;
+
+}
+
+.edu-record-bottom {
+
+    text-align: center;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #b99a6d;
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 1.5px;
+
+}
+
+.edu-website-link {
+
+    display: inline-block;
+
+    margin: 0 0 12px;
+
+    padding: 9px 14px;
+
+    background: var(--edu-ink);
+
+    border: 1px solid #986338;
+
+    color: var(--edu-cream);
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+.edu-website-link:hover {
+
+    background: #986338;
+
+    color: var(--edu-light);
+
+}
+
+/* =====================================
+   13. SCROLL REVEAL ANIMATION
+===================================== */
+
+.edu-timeline-item.edu-reveal {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+    transition: opacity 0.7s ease,
+                transform 0.7s ease;
+
+}
+
+.edu-timeline-item.edu-visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* =====================================
+   14. CURRENT EDUCATION SECTION
+===================================== */
+
+.education-page .edu-current-section {
+
+    margin: 65px 0;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+}
+
+/* =====================================
+   15. VINTAGE STUDENT CARD
+===================================== */
+
+.edu-student-card {
+
+    max-width: 850px;
+
+    margin: 25px auto;
+
+    padding: 25px;
+
+    background: var(--edu-cream);
+
+    color: var(--edu-ink);
+
+    border: 6px double var(--edu-gold);
+
+    box-shadow: 0 15px 35px #00000040;
+
+    position: relative;
+
+}
+
+.edu-id-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid #b99a6d;
+
+}
+
+.edu-university-logo {
+
+    width: 75px;
+
+    height: 75px;
+
+    flex-shrink: 0;
+
+}
+
+.edu-university-logo img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    border-radius: 0;
+
+}
+
+.edu-university-heading {
+
+    flex: 1;
+
+}
+
+.education-page .edu-university-heading h3 {
+
+    color: var(--edu-ink);
+
+    font-size: 25px;
+
+    font-weight: normal;
+
+    margin: 0 0 8px;
+
+}
+
+.edu-university-heading p {
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin: 0;
+
+}
+
+.edu-id-star {
+
+    color: #986338;
+
+    font-size: 30px;
+
+    animation: eduTwinkle 3s infinite;
+
+}
+
+.edu-id-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin: 15px 0 20px;
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+/* =====================================
+   16. STUDENT CARD PHOTO
+===================================== */
+
+.edu-id-layout {
+
+    display: grid;
+
+    grid-template-columns: 200px minmax(0, 1fr);
+
+    gap: 30px;
+
+    align-items: start;
+
+}
+
+.edu-id-photo-area {
+
+    text-align: center;
+
+}
+
+.edu-id-photo {
+
+    padding: 7px;
+
+    background: var(--edu-light);
+
+    border: 1px solid #b99a6d;
+
+    box-shadow: 4px 5px 10px #481c1820;
+
+}
+
+.edu-id-photo img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+
+    border-radius: 0;
+
+}
+
+.edu-id-photo-area p {
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin: 12px 0;
+
+}
+
+.edu-id-photo-decoration {
+
+    color: #986338;
+
+    font-size: 17px;
+
+}
+
+/* =====================================
+   17. STUDENT CARD INFORMATION
+===================================== */
+
+.edu-id-label {
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin: 0 0 8px;
+
+}
+
+.education-page .edu-id-information h3 {
+
+    font-size: 26px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+    color: var(--edu-ink);
+
+    margin: 5px 0;
+
+}
+
+.edu-id-divider {
+
+    height: 1px;
+
+    background: #b99a6d;
+
+    margin: 15px 0;
+
+}
+
+.edu-id-details {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+
+}
+
+.edu-id-field span {
+
+    display: block;
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 6px;
+
+}
+
+.edu-id-field p {
+
+    color: #481c18;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    margin: 0;
+
+}
+
+/* =====================================
+   18. STUDENT CARD BARCODE & STAMP
+===================================== */
+
+.edu-id-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding-top: 18px;
+
+    margin-top: 20px;
+
+    border-top: 1px solid #b99a6d;
+
+}
+
+.edu-barcode-area {
+
+    text-align: center;
+
+}
+
+.edu-barcode {
+
+    width: 140px;
+
+    height: 35px;
+
+    background: repeating-linear-gradient(
+        to right,
+        #481c18 0px,
+        #481c18 2px,
+        transparent 2px,
+        transparent 4px,
+        #481c18 4px,
+        #481c18 5px,
+        transparent 5px,
+        transparent 8px,
+        #481c18 8px,
+        #481c18 12px,
+        transparent 12px,
+        transparent 14px
+    );
+
+}
+
+.edu-barcode-area span {
+
+    display: block;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    color: #986338;
+
+    margin-top: 7px;
+
+}
+
+.edu-id-stamp {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 3px;
+
+    width: 90px;
+
+    height: 90px;
+
+    border: 3px double #986338;
+
+    border-radius: 50%;
+
+    color: #986338;
+
+    transform: rotate(-12deg);
+
+    opacity: 0.85;
+
+}
+
+.edu-id-stamp span {
+
+    font-size: 20px;
+
+}
+
+.edu-id-stamp strong {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+.edu-id-stamp small {
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+}
+
+.edu-id-bottom-text {
+
+    text-align: right;
+
+}
+
+.edu-id-bottom-text span {
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+}
+
+.edu-id-bottom-text p {
+
+    color: var(--edu-ink);
+
+    font-size: 17px;
+
+    font-style: italic;
+
+    margin: 8px 0 0;
+
+}
+
+/* =====================================
+   19. ABOUT MY PROGRAMME
+===================================== */
+
+.edu-programme-box {
+
+    max-width: 850px;
+
+    margin: 25px auto;
+
+    padding: 22px 28px;
+
+    background: linear-gradient(
+        135deg,
+        #481717,
+        #521e20
+    );
+
+    border: 1px solid var(--edu-gold);
+
+}
+
+.edu-programme-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+.edu-programme-heading > span {
+
+    color: var(--edu-gold);
+
+    font-size: 35px;
+
+    animation: eduTwinkle 3s infinite;
+
+}
+
+.edu-programme-heading p {
+
+    color: var(--edu-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    margin: 0 0 7px;
+
+}
+
+.education-page .edu-programme-heading h3 {
+
+    color: var(--edu-cream);
+
+    font-size: 27px;
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    margin: 0;
+
+}
+
+.edu-programme-description {
+
+    color: #e4d0b0;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin: 18px 0;
+
+}
+
+.edu-subject-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+}
+
+.edu-subject-tags span {
+
+    padding: 7px 12px;
+
+    border: 1px solid #c4a16b88;
+
+    background: #c4a16b10;
+
+    color: #e4d0b0;
+
+    font-size: 11px;
+
+    transition: 0.3s;
+
+}
+
+.edu-subject-tags span:hover {
+
+    background: var(--edu-gold);
+
+    color: var(--edu-dark);
+
+}
+
+/* =====================================
+   20. ACADEMIC ACHIEVEMENTS
+===================================== */
+
+.education-page .edu-achievements-section {
+
+    margin: 65px 0 35px;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+}
+
+.edu-achievement-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+    max-width: 1050px;
+
+    margin: auto;
+
+}
+
+.edu-achievement-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--edu-cream);
+
+    color: var(--edu-ink);
+
+    border: 5px double var(--edu-gold);
+
+    padding: 15px;
+
+    box-shadow: 0 10px 25px #00000035;
+
+    transition: transform 0.35s,
+                box-shadow 0.35s;
+
+}
+
+.edu-achievement-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 25px #c4a16b30;
+
+}
+
+.edu-certificate-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 1.5px;
+
+}
+
+.edu-certificate-top span:last-child {
+
+    font-size: 18px;
+
+    animation: eduTwinkle 3s infinite;
+
+}
+
+/* =====================================
+   21. CERTIFICATE PHOTOGRAPHS
+===================================== */
+
+.edu-certificate-photo {
+
+    background: #e6d3b1;
+
+    border: 1px solid #b99a6d;
+
+    padding: 7px;
+
+}
+
+.edu-certificate-photo img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: contain;
+
+    border-radius: 0;
+
+    transition: transform 0.4s;
+
+}
+
+.edu-certificate-photo:hover img {
+
+    transform: scale(1.04);
+
+}
+
+.edu-certificate-zoom {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    border: 1px solid var(--edu-gold);
+
+    border-radius: 50%;
+
+    background: #260b0cdd;
+
+    color: var(--edu-cream);
+
+    font-size: 24px;
+
+    opacity: 0;
+
+    transition: 0.3s;
+
+}
+
+.edu-certificate-photo:hover .edu-certificate-zoom,
+.edu-certificate-photo:focus-visible .edu-certificate-zoom {
+
+    opacity: 1;
+
+}
+
+/* =====================================
+   22. CERTIFICATE CONTENT
+===================================== */
+
+.edu-certificate-content {
+
+    flex: 1;
+
+    text-align: center;
+
+    padding: 15px 5px 5px;
+
+}
+
+.edu-certificate-category {
+
+    color: #986338;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    margin: 5px 0;
+
+}
+
+.education-page .edu-certificate-content h3 {
+
+    font-size: 24px;
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    line-height: 1.3;
+
+    color: var(--edu-ink);
+
+    margin: 10px 0;
+
+}
+
+.edu-certificate-year {
+
+    color: #986338;
+
+    font-size: 12px;
+
+    margin: 8px 0;
+
+}
+
+.edu-certificate-content > p:last-child {
+
+    color: #65432e;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+}
+
+.edu-certificate-view {
+
+    display: block;
+
+    width: 100%;
+
+    margin-top: 12px;
+
+    padding: 11px;
+
+    border: 1px solid #986338;
+
+    background: var(--edu-ink);
+
+    color: var(--edu-cream);
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.edu-certificate-view:hover {
+
+    background: #986338;
+
+    color: var(--edu-light);
+
+}
+
+.edu-achievement-note {
+
+    text-align: center;
+
+    color: var(--edu-gold);
+
+    font-size: 13px;
+
+    font-style: italic;
+
+    margin-top: 22px;
+
+}
+
+/* =====================================
+   23. COMPACT ENDING
+===================================== */
+
+.edu-ending {
+
+    text-align: center;
+
+    margin: 35px 0 20px;
+
+}
+
+.edu-ending .edu-ornament {
+
+    margin: 15px auto;
+
+}
+
+.edu-ending .edu-ornament span {
+
+    width: 120px;
+
+}
+
+.edu-ending p {
+
+    color: var(--edu-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+}
+
+/* =====================================
+   24. CHAPTER NAVIGATION
+===================================== */
+
+.edu-chapter-navigation {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 25px;
+
+}
+
+.edu-chapter-button {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    padding: 20px 25px;
+
+    background: #c4a16b10;
+
+    border: 1px solid var(--edu-gold);
+
+    color: var(--edu-cream);
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+.edu-chapter-button small {
+
+    color: var(--edu-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+.edu-chapter-button span {
+
+    font-size: 23px;
+
+    font-style: italic;
+
+}
+
+.edu-chapter-button:hover {
+
+    background: var(--edu-gold);
+
+    color: var(--edu-dark);
+
+    transform: translateY(-4px);
+
+}
+
+.edu-chapter-button:hover small {
+
+    color: var(--edu-dark);
+
+}
+
+.edu-next-chapter {
+
+    text-align: right;
+
+}
+
+.edu-chapter-counter {
+
+    color: var(--edu-gold);
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    white-space: nowrap;
+
+}
+
+/* =====================================
+   25. PHOTO LIGHTBOX
+===================================== */
+
+.education-page.edu-modal-open {
+
+    overflow: hidden;
+
+}
+
+.edu-lightbox {
+
+    position: fixed;
+
+    width: min(90vw, 950px);
+
+    max-height: 92vh;
+
+    padding: 20px;
+
+    margin: auto;
+
+    background: var(--edu-dark);
+
+    color: var(--edu-cream);
+
+    border: 5px double var(--edu-gold);
+
+    overflow: auto;
+
+}
+
+.edu-lightbox::backdrop {
+
+    background: #100505ed;
+
+    backdrop-filter: blur(7px);
+
+}
+
+.edu-lightbox[open] {
+
+    animation: eduModalEntrance 0.3s ease;
+
+}
+
+.edu-lightbox-close {
+
+    position: sticky;
+
+    top: 0;
+
+    display: block;
+
+    margin-left: auto;
+
+    z-index: 5;
+
+    width: 42px;
+
+    height: 42px;
+
+    background: var(--edu-dark);
+
+    color: var(--edu-gold);
+
+    border: 1px solid var(--edu-gold);
+
+    border-radius: 50%;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.edu-lightbox-close:hover {
+
+    background: var(--edu-gold);
+
+    color: var(--edu-dark);
+
+}
+
+.edu-lightbox-content {
+
+    padding: 15px;
+
+    text-align: center;
+
+}
+
+.edu-lightbox-content img {
+
+    display: block;
+
+    width: auto;
+
+    max-width: 100%;
+
+    height: auto;
+
+    max-height: 65vh;
+
+    margin: auto;
+
+    object-fit: contain;
+
+    border: 3px solid var(--edu-cream);
+
+    border-radius: 0;
+
+}
+
+.edu-lightbox-content p {
+
+    font-size: 22px;
+
+    font-style: italic;
+
+    margin: 18px 0 10px;
+
+}
+
+.edu-lightbox-decoration {
+
+    color: var(--edu-gold);
+
+    font-size: 15px;
+
+}
+
+/* =====================================
+   26. FOOTER
+===================================== */
+
+.education-page footer {
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    background: var(--edu-dark);
+
+    border-top: 1px solid var(--edu-gold);
+
+}
+
+.edu-footer-links {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+.edu-footer-links a {
+
+    color: var(--edu-gold);
+
+    font-size: 14px;
+
+    text-decoration: none;
+
+}
+
+.edu-footer-links a:hover {
+
+    color: var(--edu-cream);
+
+    text-decoration: underline;
+
+}
+
+/* =====================================
+   27. BLINKING STARS AND DIAMONDS
+===================================== */
+
+.edu-sparkles {
+
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 2;
+
+}
+
+.edu-sparkles span {
+
+    position: absolute;
+
+    color: var(--edu-gold);
+
+    font-size: 21px;
+
+    animation: eduTwinkle 4s infinite;
+
+}
+
+.edu-sparkles span:nth-child(1) {
+
+    top: 22%;
+
+    left: 5%;
+
+}
+
+.edu-sparkles span:nth-child(2) {
+
+    top: 35%;
+
+    right: 4%;
+
+    animation-delay: 1s;
+
+}
+
+.edu-sparkles span:nth-child(3) {
+
+    top: 50%;
+
+    left: 3%;
+
+    animation-delay: 2s;
+
+}
+
+.edu-sparkles span:nth-child(4) {
+
+    top: 20%;
+
+    right: 25%;
+
+    animation-delay: 3s;
+
+}
+
+.edu-sparkles span:nth-child(5) {
+
+    top: 75%;
+
+    right: 6%;
+
+}
+
+.edu-sparkles span:nth-child(6) {
+
+    top: 70%;
+
+    left: 7%;
+
+    animation-delay: 1.5s;
+
+}
+
+.edu-sparkles span:nth-child(7) {
+
+    top: 85%;
+
+    left: 30%;
+
+}
+
+.edu-sparkles span:nth-child(8) {
+
+    top: 15%;
+
+    left: 25%;
+
+    animation-delay: 2.5s;
+
+}
+
+.edu-sparkles span:nth-child(9) {
+
+    top: 90%;
+
+    right: 20%;
+
+}
+
+.edu-sparkles span:nth-child(10) {
+
+    top: 45%;
+
+    right: 3%;
+
+    animation-delay: 1s;
+
+}
+
+.edu-sparkles span:nth-child(11) {
+
+    top: 60%;
+
+    right: 2%;
+
+    animation-delay: 2s;
+
+}
+
+.edu-sparkles span:nth-child(12) {
+
+    top: 95%;
+
+    left: 10%;
+
+    animation-delay: 3s;
+
+}
+
+/* =====================================
+   28. ANIMATIONS
+===================================== */
+
+@keyframes eduTwinkle {
+
+    0%, 100% {
+
+        opacity: 0.25;
+
+        text-shadow: none;
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+        text-shadow: 0 0 15px #ffe5a3;
+
+    }
+
+}
+
+@keyframes eduFloat {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-6px);
+
+    }
+
+}
+
+@keyframes eduDiamondGlow {
+
+    0%, 100% {
+
+        box-shadow: 0 0 3px #c4a16b30;
+
+    }
+
+    50% {
+
+        box-shadow: 0 0 15px #c4a16b99;
+
+    }
+
+}
+
+@keyframes eduModalEntrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.95);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+/* =====================================
+   29. TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .education-page .education-main {
+
+        width: 92%;
+
+    }
+
+    .edu-timeline-item {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            45px
+            minmax(0, 1fr);
+
+    }
+
+    .edu-left .edu-timeline-card::after {
+
+        right: -23px;
+
+        width: 18px;
+
+    }
+
+    .edu-right .edu-timeline-card::before {
+
+        left: -23px;
+
+        width: 18px;
+
+    }
+
+    .edu-stage-number {
+
+        font-size: 50px;
+
+    }
+
+    .edu-stage-name {
+
+        font-size: 18px;
+
+    }
+
+    .edu-school-photo img {
+
+        height: 180px;
+
+    }
+
+    .edu-achievement-grid {
+
+        gap: 12px;
+
+    }
+
+    .edu-achievement-card {
+
+        padding: 10px;
+
+    }
+
+    .edu-certificate-photo img {
+
+        height: 160px;
+
+    }
+
+}
+
+/* =====================================
+   30. MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 700px) {
+
+    .education-page header {
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+    .education-page nav {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+    }
+
+    .education-page nav a {
+
+        font-size: 10px;
+
+    }
+
+    .education-page .education-main {
+
+        width: 92%;
+
+        padding-top: 20px;
+
+    }
+
+    .edu-page-number {
+
+        display: none;
+
+    }
+
+    .education-page .edu-banner {
+
+        padding: 40px 20px;
+
+    }
+
+    .edu-banner-description {
+
+        font-size: 15px;
+
+    }
+
+    .edu-eyebrow {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .edu-banner-small {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .edu-section-heading > p:not(.edu-eyebrow) {
+
+        font-size: 14px;
+
+    }
+
+    /* SINGLE-SIDED MOBILE TIMELINE */
+
+    .edu-timeline::before {
+
+        left: 15px;
+
+    }
+
+    .edu-timeline-item {
+
+        grid-template-columns: 30px minmax(0, 1fr);
+
+        gap: 12px;
+
+        margin-bottom: 25px;
+
+    }
+
+    .edu-left .edu-timeline-card,
+    .edu-right .edu-timeline-card {
+
+        grid-column: 2;
+
+        grid-row: 2;
+
+    }
+
+    .edu-left .edu-timeline-date,
+    .edu-right .edu-timeline-date {
+
+        grid-column: 2;
+
+        grid-row: 1;
+
+        padding: 0;
+
+        text-align: left;
+
+        align-items: flex-start;
+
+        gap: 5px;
+
+    }
+
+    .edu-timeline-dot {
+
+        grid-column: 1;
+
+        grid-row: 2;
+
+        width: 26px;
+
+        height: 26px;
+
+        font-size: 12px;
+
+    }
+
+    .edu-left .edu-timeline-card::after,
+    .edu-right .edu-timeline-card::before {
+
+        display: none;
+
+    }
+
+    .edu-stage-number {
+
+        display: none;
+
+    }
+
+    .edu-stage-year {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .edu-stage-name {
+
+        font-size: 17px;
+
+    }
+
+    .edu-stage-decoration {
+
+        display: none;
+
+    }
+
+    .edu-current-badge {
+
+        font-size: 8px;
+
+        padding: 6px 9px;
+
+    }
+
+    .edu-timeline-card {
+
+        padding: 12px;
+
+    }
+
+    .edu-school-photo img {
+
+        height: 190px;
+
+    }
+
+    .education-page .edu-record-content h3 {
+
+        font-size: 25px;
+
+    }
+
+    .edu-record-description {
+
+        font-size: 13px;
+
+    }
+
+    .edu-record-details p {
+
+        font-size: 12px;
+
+    }
+
+    .edu-timeline-end {
+
+        text-align: left;
+
+        padding-left: 7px;
+
+    }
+
+    /* STUDENT CARD MOBILE */
+
+    .edu-student-card {
+
+        padding: 15px;
+
+    }
+
+    .edu-university-logo {
+
+        width: 48px;
+
+        height: 48px;
+
+    }
+
+    .edu-id-header {
+
+        gap: 10px;
+
+    }
+
+    .education-page .edu-university-heading h3 {
+
+        font-size: 18px;
+
+    }
+
+    .edu-university-heading p {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .edu-id-title {
+
+        font-size: 7px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .edu-id-layout {
+
+        grid-template-columns: 110px minmax(0, 1fr);
+
+        gap: 15px;
+
+    }
+
+    .edu-id-photo img {
+
+        height: 145px;
+
+    }
+
+    .edu-id-photo-area p {
+
+        font-size: 7px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .education-page .edu-id-information h3 {
+
+        font-size: 19px;
+
+    }
+
+    .edu-id-details {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+    }
+
+    .edu-id-field p {
+
+        font-size: 12px;
+
+    }
+
+    .edu-id-stamp {
+
+        width: 65px;
+
+        height: 65px;
+
+    }
+
+    .edu-id-stamp span {
+
+        font-size: 14px;
+
+    }
+
+    .edu-id-stamp strong,
+    .edu-id-stamp small {
+
+        font-size: 7px;
+
+        letter-spacing: 0;
+
+    }
+
+    .edu-barcode {
+
+        width: 90px;
+
+        height: 25px;
+
+    }
+
+    .edu-barcode-area span {
+
+        font-size: 6px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .edu-id-bottom-text span {
+
+        font-size: 7px;
+
+    }
+
+    .edu-id-bottom-text p {
+
+        font-size: 12px;
+
+    }
+
+    /* PROGRAMME INFORMATION */
+
+    .edu-programme-box {
+
+        padding: 18px;
+
+    }
+
+    .education-page .edu-programme-heading h3 {
+
+        font-size: 23px;
+
+    }
+
+    .edu-programme-description {
+
+        font-size: 14px;
+
+    }
+
+    /* ACHIEVEMENTS */
+
+    .edu-achievement-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .edu-certificate-photo img {
+
+        height: 130px;
+
+    }
+
+    .education-page .edu-certificate-content h3 {
+
+        font-size: 20px;
+
+    }
+
+    .edu-certificate-content > p:last-child {
+
+        font-size: 12px;
+
+    }
+
+    /* CHAPTER NAVIGATION */
+
+    .edu-chapter-navigation {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 12px;
+
+    }
+
+    .edu-chapter-counter {
+
+        display: none;
+
+    }
+
+    .edu-chapter-button {
+
+        padding: 15px 12px;
+
+    }
+
+    .edu-chapter-button small {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .edu-chapter-button span {
+
+        font-size: 18px;
+
+    }
+
+    .edu-lightbox {
+
+        padding: 10px;
+
+    }
+
+    .edu-lightbox-content {
+
+        padding: 10px;
+
+    }
+
+}
+
+/* =====================================
+   31. SMALL MOBILE SCREEN
+===================================== */
+
+@media (max-width: 420px) {
+
+    .edu-achievement-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .edu-achievement-card {
+
+        width: 100%;
+
+        max-width: 330px;
+
+        margin: auto;
+
+    }
+
+    .edu-certificate-photo img {
+
+        height: 200px;
+
+    }
+
+    .edu-id-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .edu-id-photo-area {
+
+        max-width: 160px;
+
+        margin: auto;
+
+    }
+
+    .edu-id-photo img {
+
+        height: 180px;
+
+    }
+
+    .edu-id-details {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .edu-id-bottom-text {
+
+        display: none;
+
+    }
+
+    .edu-ornament span {
+
+        width: 50px;
+
+    }
+
+}
+
+/* =====================================
+   32. REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .education-page *,
+    .education-page *::before,
+    .education-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+    .edu-timeline-item.edu-reveal {
+
+        opacity: 1;
+
+        transform: none;
+
+    }
+
+    .edu-ribbon marquee {
+
+        display: none;
+
+    }
+
+    .edu-ribbon::after {
+
+        content: "Education — Knowledge — Academic Achievements";
+
+        display: block;
+
+        text-align: center;
+
+    }
+
+}
+
+/* =====================================
+   COMPACT EDUCATIONAL BACKGROUND
+===================================== */
+
+/* Kecilkan keseluruhan timeline */
+
+.education-page .edu-timeline {
+    max-width: 850px;
+    margin: 25px auto 0;
+}
+
+/* Kurangkan jarak antara kotak */
+
+.education-page .edu-timeline-item {
+    margin-bottom: 25px;
+}
+
+/* Kotak educational background */
+
+.education-page .edu-timeline-card {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    border: 4px double var(--edu-gold);
+}
+
+/* Kekalkan kotak dekat dengan timeline */
+
+.education-page .edu-left .edu-timeline-card {
+    justify-self: end;
+}
+
+.education-page .edu-right .edu-timeline-card {
+    justify-self: start;
+}
+
+/* Kecilkan gambar sekolah */
+
+.education-page .edu-school-photo img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+}
+
+/* Bahagian atas kotak */
+
+.education-page .edu-record-top {
+    margin-bottom: 8px;
+    font-size: 8px;
+}
+
+/* Kurangkan ruang dalam kotak */
+
+.education-page .edu-record-content {
+    padding: 10px 3px 3px;
+}
+
+/* Heading Primary, Secondary dan University */
+
+.education-page .edu-record-content h3 {
+    font-size: 24px;
+    margin: 5px 0;
+}
+
+/* Nama sekolah */
+
+.education-page .edu-school-name {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 5px 0;
+}
+
+/* Garisan divider */
+
+.education-page .edu-record-divider {
+    margin: 8px 0;
+}
+
+/* Kotak maklumat sekolah */
+
+.education-page .edu-record-details {
+    padding: 7px 9px;
+}
+
+.education-page .edu-record-details p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 3px 0;
+}
+
+/* Description sekolah */
+
+.education-page .edu-record-description {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+/* Bahagian bawah kotak */
+
+.education-page .edu-record-bottom {
+    padding-top: 8px;
+    font-size: 7px;
+    letter-spacing: 1px;
+}
+
+/* University website button */
+
+.education-page .edu-website-link {
+    font-size: 11px;
+    padding: 7px 10px;
+    margin-bottom: 8px;
+}
+
+/* Kecilkan nombor timeline */
+
+.education-page .edu-stage-number {
+    font-size: 48px;
+}
+
+.education-page .edu-stage-name {
+    font-size: 18px;
+}
+
+.education-page .edu-stage-year {
+    font-size: 11px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 700px) {
+
+    .education-page .edu-timeline-card {
+        max-width: 350px;
+        justify-self: start;
+    }
+
+    .education-page .edu-school-photo img {
+        height: 140px;
+    }
+
+    .education-page .edu-record-content h3 {
+        font-size: 22px;
+    }
+
+}
+
+/* =====================================
+   FULL IMAGE IN ACHIEVEMENT BOX
+===================================== */
+
+.education-page .edu-certificate-photo {
+    width: 100%;
+    height: 220px;
+    padding: 0;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.education-page .edu-certificate-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+}
+/* FOOTER TAGLINE AND COPYRIGHT */
+
+body .simple-footer .simple-footer-tagline {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #f2e5ca;
+    margin: 0 0 20px;
+}
+
+body .simple-footer .simple-footer-copyright {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #c4a16b;
+    margin: 0;
+}
+/* REMOVE FLOATING BACK TO TOP BUTTONS */
+
+#backToTop,
+#back-to-top,
+#exp-back-to-top,
+#skills-back-to-top,
+#skill-back-to-top,
+#sk-back-to-top,
+#gal-back-to-top,
+#fav-back-to-top,
+button[aria-label="Back to top" i] {
+    display: none !important;
+}
+/* =====================================
+   STANDARD FOOTER NAVIGATION FIX
+===================================== */
+
+html body footer.simple-footer .simple-footer-links {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 20px !important;
+    margin-bottom: 25px !important;
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    color: #c4a16b !important;
+}
+
+html body footer.simple-footer .simple-footer-links a,
+html body footer.simple-footer .simple-footer-links a:link,
+html body footer.simple-footer .simple-footer-links a:visited {
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    color: #c4a16b !important;
+    text-decoration: none !important;
+    letter-spacing: 0 !important;
+    border-bottom: none !important;
+}
+
+html body footer.simple-footer .simple-footer-links span {
+    color: #c4a16b !important;
+}
+
+html body footer.simple-footer .simple-footer-links a:hover {
+    color: #f2e5ca !important;
+    text-decoration: none !important;
+    border-bottom: none !important;
+}

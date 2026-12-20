@@ -1,0 +1,2002 @@
+
+/* ========================================
+   01. CONTACT COLOUR PALETTE
+======================================== */
+
+.contact-page {
+
+    --con-wine: #381210;
+    --con-dark: #280d0c;
+    --con-light-wine: #481c18;
+    --con-cream: #f2e5ca;
+    --con-beige: #e6d3b1;
+    --con-gold: #c4a16b;
+    --con-dark-gold: #986338;
+    --con-brown: #65432e;
+
+    margin: 0;
+    padding: 0;
+
+    min-height: 100vh;
+
+    background: radial-gradient(
+        ellipse at top,
+        #481c18,
+        #381210 50%,
+        #280d0c
+    );
+
+    color: var(--con-cream);
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    overflow-x: hidden;
+
+}
+
+.contact-page *,
+.contact-page *::before,
+.contact-page *::after {
+
+    box-sizing: border-box;
+
+}
+
+.contact-page a {
+
+    color: inherit;
+    text-decoration: none;
+
+}
+
+.contact-page button {
+
+    font-family: inherit;
+    cursor: pointer;
+
+}
+
+.contact-page [hidden] {
+
+    display: none !important;
+
+}
+
+.contact-page :focus-visible {
+
+    outline: 2px solid var(--con-gold);
+    outline-offset: 4px;
+
+}
+
+
+/* ========================================
+   02. NAVIGATION BAR
+======================================== */
+
+.contact-page .con-navbar {
+
+    position: relative;
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    width: 100%;
+    min-height: 74px;
+
+    padding: 20px 5%;
+
+    background: var(--con-dark);
+
+    border-bottom: 1px solid var(--con-gold);
+
+}
+
+.contact-page .con-logo {
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+    font-weight: bold;
+    font-style: italic;
+
+    color: var(--con-cream);
+
+    white-space: nowrap;
+
+}
+
+.contact-page .con-nav-links {
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+
+    gap: 17px;
+
+}
+
+.contact-page .con-nav-links a {
+
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    padding: 7px 0;
+
+    color: var(--con-cream);
+
+    border-bottom: 1px solid transparent;
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page .con-nav-links a:hover,
+.contact-page .con-nav-links a.active {
+
+    color: var(--con-gold);
+
+    border-bottom-color: var(--con-gold);
+
+}
+
+.contact-page .con-menu-toggle {
+
+    display: none;
+
+    background: transparent;
+
+    border: none;
+
+    color: var(--con-gold);
+
+    font-size: 25px;
+
+}
+
+
+/* ========================================
+   03. FLOATING STARS
+======================================== */
+
+.contact-page .con-stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+}
+
+.contact-page .con-stars span {
+
+    position: absolute;
+
+    font-size: 19px;
+
+    color: var(--con-gold);
+
+    animation: conTwinkle 5s ease-in-out infinite;
+
+}
+
+.contact-page .con-stars span:nth-child(1) {
+
+    top: 22%;
+    left: 3%;
+
+}
+
+.contact-page .con-stars span:nth-child(2) {
+
+    top: 45%;
+    right: 3%;
+
+    animation-delay: 1s;
+
+}
+
+.contact-page .con-stars span:nth-child(3) {
+
+    top: 70%;
+    left: 4%;
+
+    animation-delay: 2s;
+
+}
+
+.contact-page .con-stars span:nth-child(4) {
+
+    top: 15%;
+    right: 8%;
+
+    animation-delay: 3s;
+
+}
+
+.contact-page .con-stars span:nth-child(5) {
+
+    top: 90%;
+    right: 5%;
+
+}
+
+.contact-page .con-stars span:nth-child(6) {
+
+    top: 50%;
+    left: 2%;
+
+    animation-delay: 2s;
+
+}
+
+@keyframes conTwinkle {
+
+    0%, 100% {
+
+        opacity: 0.2;
+
+    }
+
+    50% {
+
+        opacity: 0.8;
+
+        transform: translateY(-6px);
+
+    }
+
+}
+
+
+/* ========================================
+   04. MAIN CONTAINER
+   SAME STANDARD AS FAMILY
+======================================== */
+
+.contact-page .con-main {
+
+    width: 88%;
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 30px 0 65px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+/* ========================================
+   05. BACK TO HOME
+======================================== */
+
+.contact-page .con-top-navigation {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+
+}
+
+.contact-page .con-back-home {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 12px 24px;
+
+    background: #481717;
+
+    border: 1px solid var(--con-gold);
+
+    border-radius: 40px;
+
+    color: var(--con-cream);
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page .con-back-home:hover {
+
+    background: var(--con-gold);
+
+    color: var(--con-dark);
+
+    transform: translateX(-5px);
+
+}
+
+.contact-page .con-page-label {
+
+    color: var(--con-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* ========================================
+   06. HERO BANNER
+======================================== */
+
+.contact-page .con-hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 65px 35px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #602523,
+        #260b0c
+    );
+
+    border: 1px solid var(--con-gold);
+
+}
+
+.contact-page .con-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 9px;
+
+    border: 1px solid #c4a16b66;
+
+    pointer-events: none;
+
+}
+
+
+/* HERO CORNER DECORATIONS */
+
+.contact-page .con-corner {
+
+    position: absolute;
+
+    color: var(--con-gold);
+
+    font-size: 28px;
+
+    animation: conTwinkle 5s infinite;
+
+}
+
+.contact-page .con-corner.top-left {
+
+    top: 20px;
+    left: 25px;
+
+}
+
+.contact-page .con-corner.top-right {
+
+    top: 20px;
+    right: 25px;
+
+    animation-delay: 1s;
+
+}
+
+.contact-page .con-corner.bottom-left {
+
+    bottom: 20px;
+    left: 25px;
+
+    animation-delay: 2s;
+
+}
+
+.contact-page .con-corner.bottom-right {
+
+    bottom: 20px;
+    right: 25px;
+
+    animation-delay: 3s;
+
+}
+
+.contact-page .con-hero-decoration {
+
+    font-size: 27px;
+
+    color: var(--con-gold);
+
+    margin-bottom: 20px;
+
+}
+
+.contact-page .con-eyebrow {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+    color: var(--con-gold);
+
+}
+
+
+/* MAIN HERO TITLE */
+
+.contact-page .con-hero h1 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(40px, 7vw, 90px);
+
+    font-weight: normal;
+
+    line-height: 1.15;
+
+    margin: 20px 0;
+
+    color: var(--con-cream);
+
+}
+
+.contact-page .con-hero h1 em {
+
+    color: var(--con-gold);
+
+    font-weight: normal;
+
+}
+
+.contact-page .con-hero-description {
+
+    font-family: Georgia, serif;
+
+    font-size: 19px;
+
+    font-style: italic;
+
+    color: var(--con-beige);
+
+    max-width: 700px;
+
+    margin: 20px auto;
+
+}
+
+.contact-page .con-hero-small {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: var(--con-gold);
+
+    margin-bottom: 0;
+
+}
+
+
+/* ========================================
+   07. GOLD ORNAMENT
+======================================== */
+
+.contact-page .con-ornament {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    color: var(--con-gold);
+
+    font-size: 19px;
+
+    margin: 25px auto;
+
+}
+
+.contact-page .con-ornament span {
+
+    width: 90px;
+
+    height: 1px;
+
+    background: var(--con-gold);
+
+}
+
+
+/* ========================================
+   08. MOVING MARQUEE
+======================================== */
+
+.contact-page .con-marquee {
+
+    overflow: hidden;
+
+    background: var(--con-gold);
+
+    color: var(--con-dark);
+
+    padding: 9px 15px;
+
+    margin: 22px 0 35px;
+
+    border-top: 1px solid #ead6ad;
+
+    border-bottom: 1px solid #ead6ad;
+
+}
+
+.contact-page .con-marquee-track {
+
+    display: flex;
+
+    width: max-content;
+
+    animation: conMarquee 28s linear infinite;
+
+}
+
+.contact-page .con-marquee-track span {
+
+    flex-shrink: 0;
+
+    white-space: nowrap;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    font-style: italic;
+
+    letter-spacing: 2px;
+
+}
+
+.contact-page .con-marquee:hover
+.con-marquee-track {
+
+    animation-play-state: paused;
+
+}
+
+@keyframes conMarquee {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(-50%);
+
+    }
+
+}
+
+
+/* ========================================
+   09. CONTACT SECTION HEADING
+======================================== */
+
+.contact-page .con-letter-section {
+
+    padding: 40px 0 25px;
+
+}
+
+.contact-page .con-section-heading {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+.contact-page .con-section-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--con-gold);
+
+}
+
+.contact-page .con-section-heading h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(32px, 5vw, 55px);
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    color: var(--con-cream);
+
+    margin: 20px 0;
+
+}
+
+
+/* ========================================
+   10. VINTAGE LETTER CONTAINER
+======================================== */
+
+.contact-page .con-letter {
+
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 9px;
+
+    background: var(--con-cream);
+
+    border: 1px solid var(--con-gold);
+
+    color: var(--con-brown);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+
+}
+
+.contact-page .con-letter-inner {
+
+    position: relative;
+
+    padding: 40px 45px;
+
+    background: linear-gradient(
+        135deg,
+        #f7ebd3,
+        #f2e5ca,
+        #e9d6b6
+    );
+
+    border: 1px solid #b99a6d;
+
+}
+
+
+/* ========================================
+   11. LETTER HEADER
+======================================== */
+
+.contact-page .con-letter-header {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) 120px;
+
+    align-items: start;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #b99a6d;
+
+}
+
+.contact-page .con-letter-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--con-dark-gold);
+
+    margin: 0 0 15px;
+
+}
+
+.contact-page .con-letter-intro h3 {
+
+    font-family: Georgia, serif;
+
+    font-size: 38px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    color: var(--con-light-wine);
+
+    margin: 0 0 15px;
+
+}
+
+.contact-page .con-letter-description {
+
+    font-family: Georgia, serif;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+    color: var(--con-brown);
+
+    margin: 0;
+
+}
+
+
+/* ========================================
+   12. VINTAGE POSTAGE STAMP
+======================================== */
+
+.contact-page .con-postage {
+
+    position: relative;
+
+    width: 120px;
+
+    min-height: 140px;
+
+}
+
+.contact-page .con-stamp {
+
+    position: relative;
+
+    width: 100px;
+
+    padding: 10px 6px;
+
+    margin-left: auto;
+
+    background: #e6d3b1;
+
+    border: 3px dotted #986338;
+
+    outline: 1px solid #b99a6d;
+
+    color: var(--con-brown);
+
+    text-align: center;
+
+    transform: rotate(5deg);
+
+}
+
+.contact-page .con-stamp-top {
+
+    display: block;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 7px;
+
+    letter-spacing: 1px;
+
+}
+
+.contact-page .con-stamp-circle {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+
+    margin: 9px auto;
+
+    border: 1px solid var(--con-dark-gold);
+
+    border-radius: 50%;
+
+    font-size: 37px;
+
+    color: var(--con-dark-gold);
+
+}
+
+.contact-page .con-stamp-bottom {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+.contact-page .con-stamp small {
+
+    display: block;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 7px;
+
+    margin-top: 5px;
+
+}
+
+
+/* POSTMARK */
+
+.contact-page .con-postmark {
+
+    position: absolute;
+
+    bottom: -5px;
+    left: -15px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+
+    width: 70px;
+    height: 70px;
+
+    border: 2px double #986338;
+
+    border-radius: 50%;
+
+    color: var(--con-dark-gold);
+
+    opacity: 0.65;
+
+    transform: rotate(-18deg);
+
+    pointer-events: none;
+
+}
+
+.contact-page .con-postmark span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 6px;
+
+    letter-spacing: 1px;
+
+}
+
+.contact-page .con-postmark strong {
+
+    font-size: 15px;
+
+    font-weight: normal;
+
+}
+
+
+/* ========================================
+   13. CONTACT FORM LAYOUT
+======================================== */
+
+.contact-page #con-form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+
+    margin: 0;
+
+}
+
+.contact-page .con-form-row {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+.contact-page .con-form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+    min-width: 0;
+
+}
+
+.contact-page .con-form-group label {
+
+    font-family: Georgia, serif;
+
+    font-size: 16px;
+
+    color: var(--con-light-wine);
+
+}
+
+.contact-page .con-form-group label span {
+
+    color: var(--con-dark-gold);
+
+}
+
+
+/* ========================================
+   14. INPUT AND TEXTAREA
+======================================== */
+
+.contact-page .con-form-group input,
+.contact-page .con-form-group textarea {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 14px 15px;
+
+    background: #fff7e7;
+
+    color: var(--con-light-wine);
+
+    border: 1px solid #b99a6d;
+
+    border-radius: 0;
+
+    font-family: Poppins, Arial, sans-serif;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    outline: none;
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page .con-form-group input::placeholder,
+.contact-page .con-form-group textarea::placeholder {
+
+    color: #98704e;
+
+    opacity: 0.8;
+
+}
+
+.contact-page .con-form-group input:focus,
+.contact-page .con-form-group textarea:focus {
+
+    border-color: var(--con-dark-gold);
+
+    background: #fffbf1;
+
+    box-shadow: 0 0 0 2px rgba(152, 99, 56, 0.12);
+
+}
+
+.contact-page .con-form-group textarea {
+
+    min-height: 160px;
+
+    resize: vertical;
+
+}
+
+
+/* CHARACTER COUNTER */
+
+.contact-page .con-message-counter {
+
+    text-align: right;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    color: var(--con-dark-gold);
+
+}
+
+
+/* FORM NOTE */
+
+.contact-page .con-form-note {
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+    color: var(--con-brown);
+
+    margin: 0;
+
+}
+
+
+/* ========================================
+   15. SEND MESSAGE BUTTON
+======================================== */
+
+.contact-page .con-send-button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 13px;
+
+    width: 100%;
+
+    padding: 15px 20px;
+
+    background: var(--con-light-wine);
+
+    color: var(--con-cream);
+
+    border: 1px solid var(--con-dark-gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page .con-send-button span {
+
+    color: var(--con-gold);
+
+}
+
+.contact-page .con-send-button:hover {
+
+    background: var(--con-gold);
+
+    color: var(--con-dark);
+
+    transform: translateY(-2px);
+
+}
+
+.contact-page .con-send-button:hover span {
+
+    color: var(--con-dark);
+
+}
+
+.contact-page .con-send-button:disabled {
+
+    opacity: 0.65;
+
+    cursor: wait;
+
+    transform: none;
+
+}
+
+
+/* ========================================
+   16. FORM STATUS MESSAGE
+======================================== */
+
+.contact-page .con-form-status {
+
+    padding: 15px 18px;
+
+    border: 1px solid #b99a6d;
+
+    background: #fff7e7;
+
+    font-family: Poppins, Arial, sans-serif;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    color: var(--con-brown);
+
+}
+
+.contact-page .con-form-status.success {
+
+    color: #40543b;
+
+    border-color: #849276;
+
+    background: #e9eddf;
+
+}
+
+.contact-page .con-form-status.error {
+
+    color: #852f2b;
+
+    border-color: #b98279;
+
+    background: #f5e0d8;
+
+}
+
+
+/* ========================================
+   17. LETTER SIGNATURE
+======================================== */
+
+.contact-page .con-letter-signature {
+
+    text-align: right;
+
+    margin-top: 35px;
+
+}
+
+.contact-page .con-letter-signature p {
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    font-style: italic;
+
+    color: var(--con-brown);
+
+    margin: 0 0 8px;
+
+}
+
+.contact-page .con-letter-signature h4 {
+
+    font-family: Georgia, serif;
+
+    font-size: 32px;
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    color: var(--con-light-wine);
+
+    margin: 0;
+
+}
+
+.contact-page .con-letter-signature span {
+
+    display: inline-block;
+
+    color: var(--con-dark-gold);
+
+    font-size: 21px;
+
+    margin-top: 5px;
+
+}
+
+
+/* ========================================
+   18. CLOSING APPRECIATION MESSAGE
+======================================== */
+
+.contact-page .con-closing {
+
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    padding: 65px 25px 45px;
+
+    text-align: center;
+
+}
+
+.contact-page .con-closing-star {
+
+    color: var(--con-gold);
+
+    font-size: 36px;
+
+    margin-bottom: 20px;
+
+}
+
+.contact-page .con-closing h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(30px, 4vw, 46px);
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    color: var(--con-cream);
+
+    margin: 20px 0;
+
+}
+
+.contact-page .con-closing-description {
+
+    max-width: 650px;
+
+    margin: 20px auto;
+
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+
+    font-style: italic;
+
+    line-height: 1.9;
+
+    color: var(--con-beige);
+
+}
+
+
+/* ========================================
+   19. PREVIOUS AND NEXT CHAPTER
+======================================== */
+
+.contact-page .con-page-navigation {
+
+    display: grid;
+
+    grid-template-columns: 1fr auto 1fr;
+
+    align-items: center;
+
+    gap: 25px;
+
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+}
+
+.contact-page .con-page-link {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 110px;
+
+    padding: 22px 25px;
+
+    background: var(--con-light-wine);
+
+    color: var(--con-cream);
+
+    border: 1px solid var(--con-gold);
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page .con-page-link span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--con-gold);
+
+}
+
+.contact-page .con-page-link strong {
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    font-weight: normal;
+
+    font-style: italic;
+
+}
+
+.contact-page .con-next-page {
+
+    text-align: right;
+
+    align-items: flex-end;
+
+}
+
+.contact-page .con-page-link:hover {
+
+    background: var(--con-gold);
+
+    color: var(--con-dark);
+
+    transform: translateY(-3px);
+
+}
+
+.contact-page .con-page-link:hover span {
+
+    color: var(--con-dark);
+
+}
+
+.contact-page .con-chapter-number {
+
+    color: var(--con-gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+    text-align: center;
+
+}
+
+
+/* ========================================
+   20. FOOTER
+======================================== */
+
+.contact-page .con-footer {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    padding: 42px 25px 45px;
+
+    background: var(--con-dark);
+
+    color: var(--con-cream);
+
+    border-top: 1px solid var(--con-gold);
+
+}
+
+.contact-page .con-footer-links {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+
+    margin-bottom: 28px;
+
+    color: var(--con-gold);
+
+}
+
+.contact-page .con-footer-links a {
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    color: var(--con-gold);
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page .con-footer-links a:hover {
+
+    color: var(--con-cream);
+
+}
+
+.contact-page .con-footer h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 36px;
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    margin: 15px 0;
+
+}
+
+.contact-page .con-footer-tagline {
+
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+
+    font-style: italic;
+
+    color: var(--con-gold);
+
+    margin: 10px 0 20px;
+
+}
+
+.contact-page .con-footer-course {
+
+    font-family: Georgia, serif;
+
+    font-size: 21px;
+
+    line-height: 1.6;
+
+    margin: 10px 0;
+
+}
+
+.contact-page .con-footer-author {
+
+    font-family: Georgia, serif;
+
+    font-size: 18px;
+
+    margin: 10px 0;
+
+}
+
+.contact-page .con-footer-copyright {
+
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+
+    color: var(--con-gold);
+
+    margin: 15px 0 0;
+
+}
+
+
+/* ========================================
+   21. BACK TO TOP BUTTON
+======================================== */
+
+.contact-page #con-back-to-top {
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    z-index: 99;
+
+    width: 45px;
+    height: 45px;
+
+    background: var(--con-light-wine);
+
+    color: var(--con-gold);
+
+    border: 1px solid var(--con-gold);
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s ease;
+
+}
+
+.contact-page #con-back-to-top:hover {
+
+    background: var(--con-gold);
+
+    color: var(--con-dark);
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ========================================
+   22. TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1050px) {
+
+    .contact-page .con-main {
+
+        width: 92%;
+
+    }
+
+    .contact-page .con-menu-toggle {
+
+        display: block;
+
+    }
+
+    .contact-page .con-nav-links {
+
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        justify-content: center;
+
+        padding: 20px;
+
+        background: var(--con-dark);
+
+        border-bottom: 1px solid var(--con-gold);
+
+    }
+
+    .contact-page .con-nav-links.open {
+
+        display: flex;
+
+    }
+
+    .contact-page .con-letter {
+
+        max-width: 800px;
+
+    }
+
+}
+
+
+/* ========================================
+   23. MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 700px) {
+
+    .contact-page .con-main {
+
+        padding-top: 20px;
+
+        padding-bottom: 40px;
+
+    }
+
+    .contact-page .con-page-label {
+
+        display: none;
+
+    }
+
+    .contact-page .con-hero {
+
+        padding: 55px 22px;
+
+    }
+
+    .contact-page .con-eyebrow {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .contact-page .con-hero-small {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .contact-page .con-hero-description {
+
+        font-size: 16px;
+
+    }
+
+    .contact-page .con-corner {
+
+        font-size: 22px;
+
+    }
+
+    .contact-page .con-ornament {
+
+        gap: 10px;
+
+    }
+
+    .contact-page .con-ornament span {
+
+        width: 55px;
+
+    }
+
+    .contact-page .con-letter-section {
+
+        padding-top: 25px;
+
+    }
+
+    .contact-page .con-letter {
+
+        padding: 6px;
+
+    }
+
+    .contact-page .con-letter-inner {
+
+        padding: 25px 20px;
+
+    }
+
+    .contact-page .con-letter-header {
+
+        grid-template-columns: minmax(0, 1fr) 85px;
+
+        gap: 15px;
+
+    }
+
+    .contact-page .con-letter-intro h3 {
+
+        font-size: 30px;
+
+    }
+
+    .contact-page .con-letter-label {
+
+        font-size: 8px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .contact-page .con-letter-description {
+
+        font-size: 14px;
+
+        line-height: 1.8;
+
+    }
+
+    .contact-page .con-postage {
+
+        width: 85px;
+
+        min-height: 110px;
+
+    }
+
+    .contact-page .con-stamp {
+
+        width: 78px;
+
+        padding: 7px 4px;
+
+    }
+
+    .contact-page .con-stamp-circle {
+
+        width: 40px;
+        height: 40px;
+
+        font-size: 28px;
+
+    }
+
+    .contact-page .con-stamp-top,
+    .contact-page .con-stamp small {
+
+        font-size: 6px;
+
+    }
+
+    .contact-page .con-stamp-bottom {
+
+        font-size: 7px;
+
+    }
+
+    .contact-page .con-postmark {
+
+        width: 55px;
+        height: 55px;
+
+        left: -5px;
+
+    }
+
+    .contact-page .con-postmark span {
+
+        font-size: 5px;
+
+    }
+
+    .contact-page .con-postmark strong {
+
+        font-size: 12px;
+
+    }
+
+    .contact-page .con-form-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+    .contact-page .con-form-group input,
+    .contact-page .con-form-group textarea {
+
+        font-size: 14px;
+
+        padding: 12px;
+
+    }
+
+    .contact-page .con-form-group label {
+
+        font-size: 15px;
+
+    }
+
+    .contact-page .con-closing {
+
+        padding: 45px 15px 30px;
+
+    }
+
+    .contact-page .con-closing-description {
+
+        font-size: 15px;
+
+    }
+
+    .contact-page .con-page-navigation {
+
+        gap: 10px;
+
+    }
+
+    .contact-page .con-page-link {
+
+        min-height: 90px;
+
+        padding: 15px 10px;
+
+    }
+
+    .contact-page .con-page-link span {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .contact-page .con-page-link strong {
+
+        font-size: 19px;
+
+    }
+
+    .contact-page .con-chapter-number {
+
+        font-size: 10px;
+
+    }
+
+    .contact-page .con-footer-course {
+
+        font-size: 16px;
+
+    }
+
+    .contact-page .con-footer-author,
+    .contact-page .con-footer-copyright {
+
+        font-size: 14px;
+
+    }
+
+    .contact-page .con-footer-tagline {
+
+        font-size: 19px;
+
+    }
+
+    .contact-page #con-back-to-top {
+
+        width: 38px;
+        height: 38px;
+
+        right: 15px;
+        bottom: 15px;
+
+        font-size: 20px;
+
+    }
+
+}
+
+
+/* EXTRA SMALL SCREEN */
+
+@media (max-width: 380px) {
+
+    .contact-page .con-letter-header {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .contact-page .con-postage {
+
+        display: none;
+
+    }
+
+    .contact-page .con-chapter-number {
+
+        white-space: normal;
+
+    }
+
+    .contact-page .con-page-link strong {
+
+        font-size: 16px;
+
+    }
+
+}
+
+
+/* ========================================
+   24. REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-page *,
+    .contact-page *::before,
+    .contact-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+/* FIX CONTACT FOOTER SPACING ONLY */
+
+.contact-page footer.simple-footer .simple-footer-links {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 20px !important;
+    margin-bottom: 25px !important;
+}
+
+.contact-page footer.simple-footer .simple-footer-links a {
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    color: #c4a16b !important;
+}
+
+.contact-page footer.simple-footer h2 {
+    margin: 0 0 20px !important;
+}
+
+.contact-page footer.simple-footer .simple-footer-tagline {
+    margin: 0 0 25px !important;
+}
+
+.contact-page footer.simple-footer .simple-footer-copyright {
+    margin: 0 !important;
+}
+
+/* REMOVE FLOATING BACK TO TOP BUTTONS */
+
+#backToTop,
+#back-to-top,
+#exp-back-to-top,
+#skills-back-to-top,
+#skill-back-to-top,
+#sk-back-to-top,
+#gal-back-to-top,
+#fav-back-to-top,
+button[aria-label="Back to top" i] {
+    display: none !important;
+}

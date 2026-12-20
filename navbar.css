@@ -1,0 +1,389 @@
+
+/* =====================================
+   MY UNIVERSE — STANDARD NAVIGATION BAR
+   SHARED ACROSS ALL PAGES
+===================================== */
+
+body > header {
+
+    position: relative !important;
+
+    top: 0;
+
+    z-index: 100;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    flex-wrap: nowrap;
+
+    gap: 25px !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    min-height: 86px !important;
+
+    margin: 0 !important;
+
+    padding: 20px 5% !important;
+
+    background: #280d0c !important;
+
+    border: none !important;
+    border-bottom: 1px solid #c4a16b !important;
+
+    border-radius: 0 !important;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================
+   WEBSITE LOGO
+===================================== */
+
+body > header > a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-family: Georgia, "Times New Roman", serif !important;
+
+    font-size: 27px !important;
+
+    font-weight: bold !important;
+    font-style: italic !important;
+
+    line-height: 1.2 !important;
+
+    letter-spacing: 0 !important;
+
+    color: #f2e5ca !important;
+
+    text-decoration: none !important;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================
+   NAVIGATION MENU
+===================================== */
+
+body > header nav {
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    flex-wrap: wrap;
+
+    gap: 18px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+
+    border: none !important;
+
+}
+
+
+/* =====================================
+   NAVIGATION LINKS
+===================================== */
+
+body > header nav a {
+
+    position: relative;
+
+    display: inline-block;
+
+    margin: 0 !important;
+
+    padding: 10px 0 !important;
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: 12px !important;
+
+    font-weight: normal !important;
+
+    font-style: normal !important;
+
+    line-height: 1.4 !important;
+
+    letter-spacing: 0.5px !important;
+
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    white-space: nowrap;
+
+    color: #f2e5ca !important;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    border-bottom: 1px solid transparent !important;
+
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+    transition: color 0.3s ease,
+                border-color 0.3s ease;
+
+}
+
+
+/* =====================================
+   REMOVE OLD UNDERLINE DECORATIONS
+===================================== */
+
+body > header nav a::before,
+body > header nav a::after {
+
+    content: none !important;
+
+}
+
+
+/* =====================================
+   ACTIVE MENU AND HOVER EFFECT
+===================================== */
+
+body > header nav a:hover,
+body > header nav a.active,
+body > header nav a[aria-current="page"] {
+
+    color: #c4a16b !important;
+
+    border-bottom: 1px solid #c4a16b !important;
+
+    text-decoration: none !important;
+
+    background: transparent !important;
+
+}
+
+
+/* =====================================
+   HOMEPAGE TEXT MODE BUTTON
+===================================== */
+
+body > header #plain {
+
+    flex-shrink: 0;
+
+    white-space: nowrap;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    padding: 9px 15px;
+
+}
+
+
+/* =====================================
+   MOBILE MENU TOGGLE
+===================================== */
+
+body > header button:not(#plain) {
+
+    display: none !important;
+
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1250px) {
+
+    body > header {
+
+        flex-wrap: wrap !important;
+
+        justify-content: center !important;
+
+        gap: 15px !important;
+
+        padding: 20px 3% !important;
+
+    }
+
+    body > header nav {
+
+        position: static !important;
+
+        justify-content: center !important;
+
+        width: 100% !important;
+
+        gap: 14px !important;
+
+    }
+
+    body > header nav a {
+
+        font-size: 11px !important;
+
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    body > header {
+
+        min-height: auto !important;
+
+        padding: 18px 15px !important;
+
+        gap: 12px !important;
+
+    }
+
+    body > header > a {
+
+        font-size: 24px !important;
+
+    }
+
+    body > header nav {
+
+        gap: 8px 14px !important;
+
+    }
+
+    body > header nav a {
+
+        font-size: 10px !important;
+
+        letter-spacing: 0.3px !important;
+
+        padding: 7px 0 !important;
+
+    }
+
+}
+
+
+/* =====================================
+   ACCESSIBILITY — TEXT MODE
+===================================== */
+
+body.plain > header {
+
+    background: #ffffff !important;
+
+    border-bottom: 1px solid #777777 !important;
+
+}
+
+body.plain > header > a,
+body.plain > header nav a {
+
+    color: #111111 !important;
+
+}
+
+body.plain > header nav a.active,
+body.plain > header nav a:hover {
+
+    color: #333333 !important;
+
+    border-bottom-color: #333333 !important;
+
+}
+
+/* =========================================
+   RESPONSIVE NAVBAR FIX
+   EXPERIENCE, SKILLS AND GALLERY
+========================================= */
+
+@media (max-width: 1250px) {
+
+    .experience-page > header,
+    .skills-page > header,
+    .gallery-page > header {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: auto !important;
+        padding: 20px 3% !important;
+        gap: 15px !important;
+    }
+
+    .experience-page > header nav,
+    .skills-page > header nav,
+    .gallery-page > header nav {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+
+        gap: 18px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .experience-page > header nav a,
+    .skills-page > header nav a,
+    .gallery-page > header nav a {
+        display: inline-block !important;
+        width: auto !important;
+        flex: 0 0 auto !important;
+
+        font-family: Arial, sans-serif !important;
+        font-size: 12px !important;
+        letter-spacing: 0 !important;
+        text-transform: uppercase !important;
+        white-space: nowrap !important;
+
+        padding: 8px 0 !important;
+        margin: 0 !important;
+    }
+
+    .experience-page > header button,
+    .skills-page > header button,
+    .gallery-page > header button {
+        display: none !important;
+    }
+
+}

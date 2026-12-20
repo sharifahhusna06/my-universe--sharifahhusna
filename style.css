@@ -1,0 +1,1755 @@
+
+/* =====================================
+   01. COLOUR PALETTE
+===================================== */
+
+:root {
+    --cream: #f7e8c8;
+    --gold: #d6b57c;
+    --wine: #3e1010;
+    --ink: #451a19;
+}
+
+
+/* =====================================
+   02. GENERAL SETTINGS
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--cream);
+    background-color: #39100e;
+    background-image: url("background.webp");
+    background-repeat: repeat;
+    background-size: 560px auto;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+
+/* =====================================
+   03. NAVIGATION BAR
+===================================== */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 4%;
+    background: #260909f5;
+    border-bottom: 1px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+.brand {
+    font-size: 23px;
+    font-style: italic;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+
+/* UPDATED HOMEPAGE NAVIGATION */
+
+body:has(#chapters) > header {
+    gap: 12px;
+    padding: 18px 3%;
+}
+
+body:has(#chapters) > header nav {
+    justify-content: center;
+    gap: 12px;
+}
+
+body:has(#chapters) > header nav a {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+body:has(#chapters) > header nav a.active {
+    color: var(--gold);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+body:has(#chapters) #plain {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+
+/* =====================================
+   04. MAIN CONTENT
+===================================== */
+
+main {
+    max-width: 1250px;
+    margin: auto;
+    padding: 24px;
+}
+
+section {
+    padding: 55px 5%;
+    margin: 22px 0;
+    background: #310b0be8;
+    border: 1px solid #d6b57c88;
+    scroll-margin-top: 150px;
+}
+
+
+/* =====================================
+   05. TEXT AND HEADINGS
+===================================== */
+
+h1 {
+    font-size: clamp(48px, 7vw, 98px);
+    font-weight: normal;
+    line-height: 1.02;
+    margin-bottom: 24px;
+}
+
+h1 em {
+    color: #f7e8c8;
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: normal;
+    font-style: italic;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+h3 {
+    font-weight: normal;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    line-height: 1.6;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.lead {
+    max-width: 490px;
+}
+
+
+/* =====================================
+   06. HOME / HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 580px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 45px;
+    position: relative;
+    background: linear-gradient(
+        100deg,
+        #300808ee,
+        #30080855
+    );
+}
+
+
+/* =====================================
+   07. ANIMATED STAR
+===================================== */
+
+.spark {
+    position: absolute;
+    right: 5%;
+    top: 4%;
+    font-size: 50px;
+    color: var(--gold);
+    animation: twinkle 3s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: 0.4;
+        transform: rotate(-12deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotate(12deg);
+        text-shadow: 0 0 18px #ffe5a3;
+    }
+
+}
+
+
+/* =====================================
+   08. POLAROID PICTURE DESIGN
+===================================== */
+
+.portrait,
+.polaroid {
+    background: #f4e4c7;
+    color: var(--ink);
+    padding: 14px;
+    box-shadow: 4px 8px 18px #16030377;
+    text-align: center;
+}
+
+.portrait {
+    transform: rotate(4deg);
+    max-width: 320px;
+    margin: auto;
+    width: 100%;
+    position: relative;
+    transition: 0.4s;
+}
+
+.portrait:hover {
+    transform: rotate(0deg);
+}
+
+.portrait::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 35%;
+    width: 30%;
+    height: 25px;
+    background: #d9bd83bb;
+    transform: rotate(-8deg);
+}
+
+.portrait p,
+.polaroid p {
+    margin: 12px 0 3px;
+    font-style: italic;
+}
+
+.polaroid {
+    transition: 0.3s;
+}
+
+.polaroid:hover {
+    transform: translateY(-6px) rotate(-1deg);
+    box-shadow: 5px 12px 22px #16030388;
+}
+
+
+/* =====================================
+   09. PHOTO PLACEHOLDERS
+===================================== */
+
+.photo {
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #69332c;
+    color: #f7e8c8;
+    font-size: 45px;
+    border: 1px solid #b98d65;
+    overflow: hidden;
+}
+
+.portrait .photo {
+    aspect-ratio: 4 / 5;
+}
+
+.photo small {
+    font-size: 14px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =====================================
+   10. DECORATIVE RIBBON
+===================================== */
+
+.ribbon {
+    text-align: center;
+    background: var(--cream);
+    color: var(--ink);
+    padding: 12px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   11. CSS GRID LAYOUT
+===================================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.three {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+
+/* HOMEPAGE — TEN CHAPTER CARDS */
+
+#chapters #cards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+
+/* =====================================
+   12. CHAPTER CARDS
+===================================== */
+
+.chapter,
+.panel {
+    padding: 24px;
+    background: #4a1817;
+    border: 1px solid var(--gold);
+    color: var(--cream);
+}
+
+.chapter {
+    text-decoration: none;
+    transition:
+        transform 0.25s,
+        background 0.25s,
+        box-shadow 0.25s;
+}
+
+.chapter:hover {
+    transform: translateY(-6px);
+    background: #73312b;
+    box-shadow: 0 8px 20px #16030388;
+}
+
+.chapter span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.chapter b {
+    display: block;
+    font-size: 38px;
+    color: var(--gold);
+    font-weight: normal;
+}
+
+.chapter p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* UPDATED HOMEPAGE CHAPTER CARDS */
+
+#chapters #cards .chapter {
+    display: flex;
+    flex-direction: column;
+    padding: 22px 18px;
+    min-width: 0;
+    min-height: 185px;
+}
+
+#chapters #cards .chapter h3 {
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+#chapters #cards .chapter p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* GENERAL PANELS */
+
+.panel h3 {
+    color: var(--gold);
+}
+
+.panel ul {
+    padding-left: 20px;
+}
+
+.panel li {
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   13. VINTAGE PAPER DESIGN
+===================================== */
+
+.paper {
+    background: #f3e4c8;
+    color: var(--ink);
+    border: 5px double #8d6045;
+}
+
+.paper .eyebrow {
+    color: #75422c;
+}
+
+
+/* =====================================
+   14. BIODATA TABLE
+===================================== */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 650px;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #a77b55;
+    text-align: left;
+}
+
+th {
+    background: #e5cba5;
+    width: 35%;
+}
+
+td {
+    background: #fff4df;
+}
+
+tr:hover td {
+    background: #efdbb8;
+}
+
+caption {
+    text-align: left;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   15. EDUCATION TIMELINE
+===================================== */
+
+.timeline {
+    border-left: 2px solid #9d6847;
+    padding-left: 25px;
+    margin: 30px 0;
+}
+
+.timeline article {
+    position: relative;
+    margin: 20px 0;
+    padding: 20px;
+    background: #fff4df;
+    border: 1px solid #b98d65;
+}
+
+.timeline article::before {
+    content: "☆";
+    position: absolute;
+    left: -39px;
+    top: 15px;
+    background: #f3e4c8;
+    color: #642522;
+    font-size: 23px;
+}
+
+.timeline h3 {
+    color: #642522;
+}
+
+.timeline a {
+    font-style: italic;
+}
+
+
+/* =====================================
+   16. BUTTON DESIGN
+===================================== */
+
+.button,
+button {
+    display: inline-block;
+    background: var(--cream);
+    color: var(--ink);
+    border: 1px solid var(--gold);
+    padding: 11px 18px;
+    border-radius: 24px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.paper button,
+dialog button {
+    background: var(--wine);
+    color: var(--cream);
+}
+
+button:hover,
+.button:hover {
+    box-shadow: 0 0 0 3px #d6b57c88;
+    transform: translateY(-2px);
+}
+
+button[aria-pressed="true"] {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   17. INPUT FIELDS AND FORM DESIGN
+===================================== */
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    padding: 12px;
+    margin: 5px 0 16px;
+    border: 1px solid #a77b55;
+    border-radius: 5px;
+    background: #fff8e9;
+    color: #381414;
+    font: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #9d6847;
+}
+
+label {
+    display: block;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form {
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   18. EXPERIENCE ACCORDION
+===================================== */
+
+details {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #d6b57c66;
+}
+
+summary {
+    cursor: pointer;
+    text-decoration: underline;
+    color: var(--gold);
+}
+
+details p {
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   19. GALLERY FILTER BUTTONS
+===================================== */
+
+.filters,
+.site-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.filters {
+    margin: 20px 0;
+}
+
+.filters button {
+    min-width: 80px;
+}
+
+
+/* =====================================
+   20. MULTIMEDIA
+===================================== */
+
+video {
+    width: 100%;
+    max-width: 600px;
+    border: 4px solid #8d6045;
+    border-radius: 5px;
+}
+
+audio {
+    max-width: 100%;
+}
+
+
+/* =====================================
+   21. GUESTBOOK
+===================================== */
+
+#entries {
+    margin: 20px 0;
+}
+
+#entries article {
+    background: #fff4df;
+    border: 1px solid #b98d65;
+    padding: 18px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+#status {
+    font-size: 14px;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+
+/* =====================================
+   22. SITE MAP
+===================================== */
+
+.site-links a {
+    padding: 8px;
+    transition: 0.3s;
+}
+
+.site-links a:hover {
+    color: var(--gold);
+}
+
+
+/* =====================================
+   23. FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #260909;
+    border-top: 1px solid var(--gold);
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+footer p {
+    font-style: italic;
+}
+
+footer small {
+    color: #d9bc9b;
+    line-height: 2;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+
+/* =====================================
+   24. WELCOME POPUP / MODAL
+===================================== */
+
+dialog {
+    background: var(--cream);
+    color: var(--ink);
+    border: 4px double var(--gold);
+    max-width: 450px;
+    width: 90%;
+    padding: 30px;
+    box-shadow: 0 10px 40px #18040488;
+}
+
+dialog .eyebrow {
+    color: #75422c;
+}
+
+dialog::backdrop {
+    background: #180404bb;
+}
+
+
+/* =====================================
+   25. ACCESSIBILITY
+===================================== */
+
+.skip {
+    position: absolute;
+    top: -100px;
+    background: white;
+    color: black;
+    padding: 10px;
+    z-index: 20;
+}
+
+.skip:focus {
+    top: 0;
+}
+
+:focus-visible {
+    outline: 3px solid #c58a43;
+    outline-offset: 4px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   26. TEXT-ONLY MODE
+===================================== */
+
+.plain {
+    background: white;
+    color: #111111;
+}
+
+.plain header,
+.plain section,
+.plain footer,
+.plain .chapter,
+.plain .panel,
+.plain .polaroid,
+.plain .portrait,
+.plain .ribbon {
+    background: white;
+    color: #111111;
+    box-shadow: none;
+    transform: none;
+    border-color: #777777;
+}
+
+.plain .eyebrow,
+.plain .panel h3,
+.plain .chapter b,
+.plain summary,
+.plain footer small,
+.plain h1 em {
+    color: #333333;
+}
+
+.plain .photo,
+.plain .spark {
+    display: none;
+}
+
+.plain .portrait::before {
+    display: none;
+}
+
+.plain .sparkle-container {
+    display: none;
+}
+
+body.plain:has(#chapters) > header nav a.active {
+    color: #333333;
+}
+
+
+/* =====================================
+   27. FLOATING STARS AND DIAMONDS
+===================================== */
+
+.sparkle-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 4;
+}
+
+.sparkle {
+    position: absolute;
+    color: #f7dfad;
+    opacity: 0.3;
+    font-weight: normal;
+    text-shadow: 0 0 8px #d6b57c;
+    animation: softSparkle 5s ease-in-out infinite;
+}
+
+
+/* INDIVIDUAL STAR POSITIONS */
+
+.s1 {
+    top: 15%;
+    left: 5%;
+    font-size: 30px;
+    animation-delay: 0s;
+}
+
+.s2 {
+    top: 25%;
+    right: 7%;
+    font-size: 22px;
+    animation-delay: 1.5s;
+}
+
+.s3 {
+    top: 45%;
+    left: 3%;
+    font-size: 18px;
+    animation-delay: 2.5s;
+}
+
+.s4 {
+    top: 12%;
+    right: 24%;
+    font-size: 13px;
+    animation-delay: 3s;
+}
+
+.s5 {
+    bottom: 15%;
+    right: 5%;
+    font-size: 35px;
+    animation-delay: 1s;
+}
+
+.s6 {
+    bottom: 25%;
+    left: 7%;
+    font-size: 25px;
+    animation-delay: 2s;
+}
+
+.s7 {
+    top: 55%;
+    right: 3%;
+    font-size: 16px;
+    animation-delay: 4s;
+}
+
+.s8 {
+    top: 10%;
+    left: 25%;
+    font-size: 20px;
+    animation-delay: 3.5s;
+}
+
+.s9 {
+    bottom: 8%;
+    left: 30%;
+    font-size: 18px;
+    animation-delay: 1.8s;
+}
+
+.s10 {
+    top: 35%;
+    left: 12%;
+    font-size: 10px;
+    animation-delay: 4.5s;
+}
+
+.s11 {
+    bottom: 10%;
+    right: 30%;
+    font-size: 15px;
+    animation-delay: 2.8s;
+}
+
+.s12 {
+    bottom: 40%;
+    right: 10%;
+    font-size: 24px;
+    animation-delay: 0.8s;
+}
+
+
+/* SOFT BLINKING ANIMATION */
+
+@keyframes softSparkle {
+
+    0%, 100% {
+        opacity: 0.15;
+        transform: scale(0.85) rotate(-8deg);
+        text-shadow: 0 0 3px #d6b57c;
+    }
+
+    50% {
+        opacity: 0.85;
+        transform: scale(1.1) rotate(8deg);
+        text-shadow:
+            0 0 8px #f7dfad,
+            0 0 15px #d6b57c;
+    }
+
+}
+
+
+/* =====================================
+   28. BIODATA SECTION DESIGN
+===================================== */
+
+#biodata {
+    position: relative;
+    overflow: hidden;
+    padding: 55px 5%;
+    background: #f3e4c8;
+    color: #451a19;
+    border: 5px double #8d6045;
+}
+
+#biodata h2 {
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+#biodata .eyebrow {
+    color: #75422c;
+    letter-spacing: 3px;
+}
+
+.biodata-ornament {
+    color: #9d6847;
+    font-size: 20px;
+    letter-spacing: 5px;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   29. BACKGROUND MUSIC PLAYER
+===================================== */
+
+.background-player {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 16px;
+
+    background: #481c18;
+    border: 1px solid #c4a16b;
+    border-radius: 10px;
+
+    color: #f2e5ca;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+    z-index: 9999;
+}
+
+
+/* PLAY AND PAUSE BUTTON */
+
+#music-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 0;
+
+    flex-shrink: 0;
+
+    background: #c4a16b;
+    color: #381210;
+
+    border: 1px solid #c4a16b;
+    border-radius: 50%;
+
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#music-toggle:hover {
+    background: #f2e5ca;
+    transform: scale(1.08);
+}
+
+
+/* MUSIC INFORMATION */
+
+.background-music-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.music-label {
+    color: #c4a16b;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.background-player .music-label {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+    color: #f2e5ca;
+}
+
+.music-title {
+    color: #f2e5ca;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+}
+
+#music-status {
+    color: #c4a16b;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+}
+
+
+/* ANIMATION WHEN PLAYING */
+
+#music-toggle.playing {
+    animation: musicPulse 2s infinite;
+}
+
+@keyframes musicPulse {
+
+    0%, 100% {
+        box-shadow: 0 0 3px #c4a16b;
+    }
+
+    50% {
+        box-shadow: 0 0 12px #c4a16b;
+    }
+
+}
+
+
+/* =====================================
+   30. RESPONSIVE DESIGN — SMALL DESKTOP
+===================================== */
+
+@media (max-width: 1100px) {
+
+    #chapters #cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body:has(#chapters) > header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    body:has(#chapters) > header nav {
+        justify-content: center;
+    }
+
+}
+
+
+/* =====================================
+   31. RESPONSIVE DESIGN — TABLET
+===================================== */
+
+@media (max-width: 950px) {
+
+    header {
+        position: static;
+        flex-wrap: wrap;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        gap: 20px;
+    }
+
+    section {
+        scroll-margin-top: 10px;
+    }
+
+}
+
+
+/* =====================================
+   32. RESPONSIVE DESIGN — MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 30px 20px;
+    }
+
+    .hero,
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .portrait {
+        max-width: 240px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .spark {
+        font-size: 25px;
+    }
+
+    .brand {
+        white-space: normal;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .ribbon {
+        font-size: 12px;
+    }
+
+
+    /* HOMEPAGE CHAPTER CARDS */
+
+    #chapters #cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    #chapters #cards .chapter {
+        min-height: auto;
+        padding: 20px;
+    }
+
+    #chapters #cards .chapter h3 {
+        font-size: 22px;
+    }
+
+
+    /* HOMEPAGE NAVIGATION */
+
+    body:has(#chapters) > header nav {
+        gap: 10px;
+    }
+
+    body:has(#chapters) > header nav a {
+        font-size: 10px;
+    }
+
+
+    /* FLOATING STARS */
+
+    .sparkle {
+        font-size: 15px;
+    }
+
+    .s3,
+    .s4,
+    .s7,
+    .s9,
+    .s10,
+    .s11 {
+        display: none;
+    }
+
+
+    /* MUSIC PLAYER */
+
+    .background-player {
+        bottom: 15px;
+        left: 15px;
+        padding: 8px 12px;
+        gap: 10px;
+    }
+
+    #music-toggle {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .music-title {
+        font-size: 12px;
+    }
+
+    .music-label {
+        font-size: 8px;
+    }
+
+    .background-player .music-label {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =====================================
+   33. REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .sparkle {
+        animation: none;
+        opacity: 0.3;
+    }
+
+    #music-toggle.playing {
+        animation: none;
+    }
+
+}
+
+/* =====================================
+   HOMEPAGE — MAKE YOURSELF AT HOME
+===================================== */
+
+#main .home-welcome-space {
+
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    height: auto;
+
+    margin: 30px auto;
+    padding: 8px;
+
+    background: #e6d3b1;
+    border: 1px solid #c4a16b;
+
+    text-align: center;
+    color: #481c18;
+
+}
+
+
+/* INNER BORDER */
+
+.home-welcome-space .home-welcome-inner {
+
+    position: relative;
+    box-sizing: border-box;
+
+    padding: 30px 40px;
+
+    background: linear-gradient(
+        135deg,
+        #f7ebd3,
+        #f2e5ca,
+        #ead9ba
+    );
+
+    border: 1px solid #986338;
+
+}
+
+
+/* CORNER DECORATIONS */
+
+.home-welcome-space .home-welcome-corner {
+
+    position: absolute;
+    font-size: 22px;
+    color: #986338;
+    line-height: 1;
+
+}
+
+.home-welcome-space .hw-tl {
+
+    top: 15px;
+    left: 18px;
+
+}
+
+.home-welcome-space .hw-tr {
+
+    top: 15px;
+    right: 18px;
+
+}
+
+.home-welcome-space .hw-bl {
+
+    bottom: 15px;
+    left: 18px;
+
+}
+
+.home-welcome-space .hw-br {
+
+    bottom: 15px;
+    right: 18px;
+
+}
+
+
+/* STAR DECORATION */
+
+.home-welcome-space .home-welcome-decoration {
+
+    font-size: 24px;
+    letter-spacing: 7px;
+    color: #986338;
+
+    margin: 0 0 12px;
+
+}
+
+
+/* SMALL HEADING */
+
+.home-welcome-space .home-welcome-label {
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: normal;
+
+    color: #986338;
+
+    margin: 0 0 12px;
+
+}
+
+
+/* MAIN HEADING */
+
+.home-welcome-space h2 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(28px, 3.5vw, 38px);
+    font-style: italic;
+    font-weight: normal;
+
+    line-height: 1.3;
+
+    color: #481c18;
+
+    margin: 10px 0 15px;
+
+}
+
+
+/* GOLD DIVIDER */
+
+.home-welcome-space .home-welcome-divider {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #986338;
+    font-size: 16px;
+
+    margin: 15px auto 20px;
+
+}
+
+.home-welcome-space .home-welcome-divider span {
+
+    display: block;
+
+    width: 65px;
+    height: 1px;
+
+    background: #986338;
+
+}
+
+
+/* MAIN DESCRIPTION */
+
+.home-welcome-space .home-welcome-description {
+
+    max-width: 750px;
+
+    margin: 0 auto 15px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    color: #65432e;
+
+    text-align: center;
+
+}
+
+
+/* INVITATION */
+
+.home-welcome-space .home-welcome-invitation {
+
+    max-width: 700px;
+
+    margin: 15px auto;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-style: italic;
+
+    line-height: 1.8;
+
+    color: #65432e;
+
+}
+
+
+/* SIGNATURE */
+
+.home-welcome-space .home-welcome-signature {
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-style: italic;
+
+    color: #986338;
+
+    margin: 20px 0 0;
+
+}
+
+
+/* TEXT MODE */
+
+body.plain #main .home-welcome-space,
+body.plain .home-welcome-space .home-welcome-inner {
+
+    background: #ffffff;
+    border-color: #777777;
+    color: #111111;
+
+}
+
+body.plain .home-welcome-space h2,
+body.plain .home-welcome-space p,
+body.plain .home-welcome-space .home-welcome-corner,
+body.plain .home-welcome-space .home-welcome-divider {
+
+    color: #111111;
+
+}
+
+body.plain .home-welcome-space .home-welcome-divider span {
+
+    background: #777777;
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #main .home-welcome-space {
+
+        margin: 25px auto;
+        padding: 6px;
+
+    }
+
+    .home-welcome-space .home-welcome-inner {
+
+        padding: 30px 20px;
+
+    }
+
+    .home-welcome-space h2 {
+
+        font-size: 28px;
+
+    }
+
+    .home-welcome-space .home-welcome-description,
+    .home-welcome-space .home-welcome-invitation {
+
+        font-size: 14px;
+
+    }
+
+    .home-welcome-space .home-welcome-corner {
+
+        font-size: 17px;
+
+    }
+
+    .home-welcome-space .home-welcome-label {
+
+        font-size: 9px;
+        letter-spacing: 2px;
+
+    }
+
+}
+
+/* =====================================
+   GLOBAL IMAGE LIGHTBOX FIX
+===================================== */
+
+body > .image-lightbox {
+
+    position: fixed !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    box-sizing: border-box;
+
+    margin: 0 !important;
+    padding: 25px !important;
+
+    background: rgba(0, 0, 0, 0.92);
+
+    z-index: 99999 !important;
+
+    display: none !important;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    transform: none !important;
+
+}
+
+
+/* OPEN IMAGE LIGHTBOX */
+
+body > .image-lightbox.open {
+
+    display: flex !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+}
+
+
+/* ENLARGED PHOTOGRAPH */
+
+.image-lightbox #lightbox-image {
+
+    display: block !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    max-width: 90vw !important;
+    max-height: 78vh !important;
+
+    object-fit: contain !important;
+
+    margin: 0 auto !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    transform: none !important;
+
+    border: 2px solid #c4a16b;
+
+}
+
+
+/* IMAGE CAPTION */
+
+.image-lightbox #lightbox-caption {
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+
+    color: #f2e5ca;
+
+    text-align: center;
+
+    margin: 15px 0 0;
+
+}
+
+
+/* CLOSE BUTTON */
+
+.image-lightbox .lightbox-close {
+
+    position: absolute !important;
+
+    top: 20px !important;
+    right: 25px !important;
+
+    width: 45px;
+    height: 45px;
+
+    padding: 0;
+
+    background: #f2e5ca;
+    color: #481c18;
+
+    border: 1px solid #c4a16b;
+    border-radius: 50%;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    z-index: 100000;
+
+}
+
+.image-lightbox .lightbox-close:hover {
+
+    background: #c4a16b;
+
+}
+/* FOOTER TAGLINE AND COPYRIGHT */
+
+body .simple-footer .simple-footer-tagline {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #f2e5ca;
+    margin: 0 0 20px;
+}
+
+body .simple-footer .simple-footer-copyright {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #c4a16b;
+    margin: 0;
+}
+
+/* REMOVE FLOATING BACK TO TOP BUTTONS */
+
+#backToTop,
+#back-to-top,
+#exp-back-to-top,
+#skills-back-to-top,
+#skill-back-to-top,
+#sk-back-to-top,
+#gal-back-to-top,
+#fav-back-to-top,
+button[aria-label="Back to top" i] {
+    display: none !important;
+}

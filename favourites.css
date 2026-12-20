@@ -1,0 +1,2756 @@
+
+/* =====================================
+   01. COLOUR PALETTE
+===================================== */
+
+.favourites-page {
+
+    --fav-maroon: #381210;
+    --fav-dark: #280d0c;
+    --fav-light-maroon: #481c18;
+    --fav-cream: #f2e5ca;
+    --fav-beige: #e6d3b1;
+    --fav-gold: #c4a16b;
+    --fav-dark-gold: #986338;
+    --fav-brown: #65432e;
+
+    margin: 0;
+
+    background-color: var(--fav-maroon);
+    background-image: url("background.webp");
+    background-repeat: repeat;
+    background-size: 560px auto;
+
+    color: var(--fav-cream);
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    line-height: 1.7;
+
+}
+
+.favourites-page * {
+
+    box-sizing: border-box;
+
+}
+
+.favourites-page a {
+
+    text-decoration: none;
+
+}
+
+.favourites-page h1,
+.favourites-page h2,
+.favourites-page h3,
+.favourites-page p {
+
+    margin-top: 0;
+
+}
+
+.favourites-page section {
+
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+
+}
+
+.favourites-page button,
+.favourites-page input {
+
+    font-family: inherit;
+
+}
+
+.favourites-page button:focus-visible,
+.favourites-page a:focus-visible,
+.favourites-page input:focus-visible {
+
+    outline: 2px solid var(--fav-dark-gold);
+    outline-offset: 4px;
+
+}
+
+
+/* =====================================
+   02. NAVIGATION BAR
+===================================== */
+
+/* Main navigation follows navbar.css */
+
+.fav-navbar {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 5%;
+
+    background: var(--fav-dark);
+
+    border-bottom: 1px solid var(--fav-gold);
+
+}
+
+.fav-logo {
+
+    color: var(--fav-cream);
+
+    font-size: 27px;
+    font-style: italic;
+    font-weight: bold;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================
+   03. FLOATING STARS
+===================================== */
+
+.fav-stars {
+
+    position: fixed;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 0;
+
+}
+
+.fav-stars span {
+
+    position: absolute;
+
+    color: var(--fav-gold);
+
+    opacity: 0.35;
+
+    animation: favTwinkle 5s ease-in-out infinite;
+
+}
+
+.fav-stars span:nth-child(1) {
+
+    top: 18%;
+    left: 3%;
+    font-size: 26px;
+
+}
+
+.fav-stars span:nth-child(2) {
+
+    top: 32%;
+    right: 4%;
+    font-size: 22px;
+    animation-delay: 1s;
+
+}
+
+.fav-stars span:nth-child(3) {
+
+    top: 65%;
+    left: 4%;
+    font-size: 18px;
+    animation-delay: 2s;
+
+}
+
+.fav-stars span:nth-child(4) {
+
+    bottom: 12%;
+    right: 3%;
+    font-size: 24px;
+    animation-delay: 3s;
+
+}
+
+.fav-stars span:nth-child(5) {
+
+    bottom: 20%;
+    left: 8%;
+    font-size: 18px;
+    animation-delay: 1.5s;
+
+}
+
+.fav-stars span:nth-child(6) {
+
+    top: 12%;
+    right: 18%;
+    font-size: 16px;
+    animation-delay: 2.5s;
+
+}
+
+@keyframes favTwinkle {
+
+    0%, 100% {
+
+        opacity: 0.2;
+        transform: scale(0.9);
+
+    }
+
+    50% {
+
+        opacity: 0.8;
+        transform: scale(1.1);
+
+    }
+
+}
+
+
+/* =====================================
+   04. MAIN CONTENT
+===================================== */
+
+.favourites-page .fav-main {
+
+    position: relative;
+
+    z-index: 1;
+
+    width: 88%;
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 30px 0 65px;
+
+}
+
+
+/* =====================================
+   05. TOP NAVIGATION
+===================================== */
+
+.fav-top {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+
+}
+
+.fav-back {
+
+    display: inline-flex;
+    align-items: center;
+
+    padding: 12px 24px;
+
+    background: #481717;
+
+    border: 1px solid var(--fav-gold);
+    border-radius: 40px;
+
+    color: var(--fav-cream);
+
+    font-size: 14px;
+
+    transition: 0.3s ease;
+
+}
+
+.fav-back:hover {
+
+    background: var(--fav-gold);
+    color: var(--fav-dark);
+
+}
+
+.fav-page-label {
+
+    color: var(--fav-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-align: right;
+
+}
+
+
+/* =====================================
+   06. HERO BANNER
+===================================== */
+
+.favourites-page .fav-hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 65px 35px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #602523,
+        #260b0c
+    );
+
+    border: 1px solid var(--fav-gold);
+
+}
+
+.fav-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 9px;
+
+    border: 1px solid #c4a16b66;
+
+    pointer-events: none;
+
+}
+
+.fav-corner {
+
+    position: absolute;
+
+    font-size: 28px;
+
+    color: var(--fav-gold);
+
+    animation: favTwinkle 4s ease-in-out infinite;
+
+}
+
+.fav-corner.tl {
+
+    top: 20px;
+    left: 25px;
+
+}
+
+.fav-corner.tr {
+
+    top: 20px;
+    right: 25px;
+
+}
+
+.fav-corner.bl {
+
+    bottom: 20px;
+    left: 25px;
+
+}
+
+.fav-corner.br {
+
+    bottom: 20px;
+    right: 25px;
+
+}
+
+.fav-decoration {
+
+    font-size: 27px;
+
+    color: var(--fav-gold);
+
+    letter-spacing: 8px;
+
+    margin-bottom: 20px;
+
+}
+
+.fav-label {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: var(--fav-gold);
+
+    margin-bottom: 12px;
+
+}
+
+.fav-hero h1 {
+
+    font-size: clamp(40px, 7vw, 90px);
+
+    font-weight: normal;
+
+    line-height: 1.15;
+
+    margin: 20px 0;
+
+    color: var(--fav-cream);
+
+}
+
+.fav-hero h1 em {
+
+    color: var(--fav-gold);
+
+    font-weight: normal;
+
+}
+
+.fav-description {
+
+    max-width: 700px;
+
+    margin: 20px auto;
+
+    font-size: 19px;
+
+    font-style: italic;
+
+}
+
+.fav-ornament {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    color: var(--fav-gold);
+
+    font-size: 19px;
+
+    margin: 25px auto;
+
+}
+
+.fav-ornament span {
+
+    width: 90px;
+    height: 1px;
+
+    background: var(--fav-gold);
+
+}
+
+.fav-small {
+
+    color: var(--fav-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   07. MARQUEE
+===================================== */
+
+.fav-marquee {
+
+    overflow: hidden;
+
+    background: var(--fav-gold);
+
+    color: var(--fav-dark);
+
+    padding: 9px 15px;
+
+    margin: 22px 0 35px;
+
+}
+
+.fav-marquee-track {
+
+    display: flex;
+
+    width: max-content;
+
+    animation: favMarquee 25s linear infinite;
+
+}
+
+.fav-marquee-track span {
+
+    flex-shrink: 0;
+
+    padding-right: 40px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+.fav-marquee:hover .fav-marquee-track {
+
+    animation-play-state: paused;
+
+}
+
+@keyframes favMarquee {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(-50%);
+
+    }
+
+}
+
+
+/* =====================================
+   08. SECTION HEADINGS
+===================================== */
+
+.favourites-page .fav-section {
+
+    padding: 35px 0 45px;
+
+}
+
+.fav-heading {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+.fav-heading h2 {
+
+    font-size: clamp(35px, 5vw, 55px);
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    color: var(--fav-cream);
+
+    margin-bottom: 10px;
+
+}
+
+.fav-heading .fav-ornament {
+
+    margin: 15px auto;
+
+}
+
+.fav-heading > p:last-child {
+
+    color: var(--fav-beige);
+
+    font-size: 17px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   09. MUSIC PLAYER CONTAINER
+===================================== */
+
+.fav-player {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 40px;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #f7ebd3,
+        #e6d3b1
+    );
+
+    border: 1px solid var(--fav-gold);
+
+    outline: 1px solid #b99a6d;
+
+    outline-offset: -8px;
+
+    box-shadow: 0 12px 30px #18040455;
+
+    color: var(--fav-light-maroon);
+
+}
+
+.fav-vinyl-side {
+
+    min-width: 0;
+
+}
+
+
+/* =====================================
+   10. WOODEN TURNTABLE
+===================================== */
+
+.fav-turntable {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 430px;
+
+    aspect-ratio: 1 / 1;
+
+    margin: auto;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    border: 7px solid #4d301e;
+
+    background:
+
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            #3e211510 2px,
+            transparent 5px
+        ),
+
+        linear-gradient(
+            135deg,
+            #98704e,
+            #765034,
+            #a47b51,
+            #65432e
+        );
+
+    box-shadow:
+
+        inset 0 0 20px #32180e55,
+
+        0 12px 20px #65432e55;
+
+}
+
+.fav-deck-screw {
+
+    position: absolute;
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #c5ae89;
+
+    border: 1px solid #4d301e;
+
+}
+
+.screw-one {
+
+    top: 8px;
+    left: 8px;
+
+}
+
+.screw-two {
+
+    top: 8px;
+    right: 8px;
+
+}
+
+.screw-three {
+
+    bottom: 8px;
+    left: 8px;
+
+}
+
+.screw-four {
+
+    bottom: 8px;
+    right: 8px;
+
+}
+
+
+/* =====================================
+   11. VINYL RECORD
+===================================== */
+
+.fav-record {
+
+    position: absolute;
+
+    top: 8%;
+    left: 5%;
+
+    width: 80%;
+
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+
+    background:
+
+        repeating-radial-gradient(
+            circle,
+            #181818 0px,
+            #181818 3px,
+            #333333 4px,
+            #101010 5px
+        );
+
+    border: 3px solid #111111;
+
+    box-shadow:
+
+        0 5px 12px #00000088,
+
+        inset 0 0 20px #000000;
+
+    animation: favSpin 5s linear infinite;
+
+    animation-play-state: paused;
+
+}
+
+.fav-record.playing {
+
+    animation-play-state: running;
+
+}
+
+@keyframes favSpin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+.fav-record-shine {
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 50%;
+
+    background: conic-gradient(
+
+        transparent 0deg,
+
+        #ffffff15 40deg,
+
+        transparent 85deg,
+
+        transparent 180deg,
+
+        #ffffff12 220deg,
+
+        transparent 270deg
+
+    );
+
+    pointer-events: none;
+
+}
+
+
+/* =====================================
+   12. ARIRANG ALBUM COVER
+===================================== */
+
+.fav-record-label {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 37%;
+    height: 37%;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    background: var(--fav-light-maroon);
+
+    border: 2px solid #c4a16b;
+
+}
+
+.fav-record-label img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+}
+
+.fav-record-hole {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #c9b28c;
+
+    border: 1px solid #242424;
+
+    z-index: 3;
+
+}
+
+
+/* =====================================
+   13. TURNTABLE TONEARM
+===================================== */
+
+.fav-arm-base {
+
+    position: absolute;
+
+    top: 7%;
+    right: 7%;
+
+    width: 11%;
+
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #c9c0aa,
+        #706b61,
+        #d4c8b1
+    );
+
+    border: 3px solid #554838;
+
+    box-shadow: 0 3px 6px #00000066;
+
+    z-index: 5;
+
+}
+
+.fav-arm {
+
+    position: absolute;
+
+    top: 12.5%;
+    right: 11%;
+
+    width: 3.5%;
+    height: 58%;
+
+    transform-origin: 50% 0;
+
+    transform: rotate(-4deg);
+
+    transition: transform 0.8s ease;
+
+    z-index: 6;
+
+}
+
+.fav-turntable.is-playing .fav-arm {
+
+    transform: rotate(26deg);
+
+}
+
+.fav-arm-stick {
+
+    position: absolute;
+
+    top: 0;
+    left: 20%;
+
+    width: 60%;
+    height: 88%;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #79766e,
+        #eee6d2,
+        #a49d8e
+    );
+
+    box-shadow: 2px 2px 4px #00000055;
+
+}
+
+.fav-arm-head {
+
+    position: absolute;
+
+    bottom: 0;
+    left: -15%;
+
+    width: 130%;
+    height: 17%;
+
+    border-radius: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #111111,
+        #555555,
+        #222222
+    );
+
+    transform: rotate(8deg);
+
+    border-bottom: 3px solid var(--fav-gold);
+
+}
+
+
+/* =====================================
+   14. TURNTABLE DETAILS
+===================================== */
+
+.fav-deck-light {
+
+    position: absolute;
+
+    bottom: 9%;
+    left: 8%;
+
+    width: 9px;
+    height: 9px;
+
+    background: #3a2119;
+
+    border: 1px solid #b99a6d;
+
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+
+}
+
+.fav-turntable.is-playing .fav-deck-light {
+
+    background: #f2c876;
+
+    box-shadow: 0 0 10px #f2c876;
+
+}
+
+.fav-deck-label {
+
+    position: absolute;
+
+    bottom: 5%;
+    right: 7%;
+
+    color: #f2e5ca;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-align: right;
+
+    line-height: 1.5;
+
+}
+
+.fav-deck-label small {
+
+    font-size: 7px;
+
+    letter-spacing: 1px;
+
+}
+
+.fav-album-info {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+}
+
+.fav-album-info p {
+
+    color: var(--fav-dark-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 5px;
+
+}
+
+.fav-album-info h3 {
+
+    font-size: 30px;
+
+    font-weight: normal;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 0;
+
+}
+
+.fav-album-info > span {
+
+    color: var(--fav-brown);
+
+    font-size: 15px;
+
+    letter-spacing: 3px;
+
+}
+
+
+/* =====================================
+   15. PLAYER CONTROLS
+===================================== */
+
+.fav-controls {
+
+    min-width: 0;
+
+}
+
+.fav-player-label {
+
+    color: var(--fav-dark-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid #b99a6d;
+
+    margin-bottom: 20px;
+
+}
+
+.fav-now-playing > span {
+
+    color: var(--fav-dark-gold);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+.fav-now-playing h3 {
+
+    font-size: clamp(25px, 3vw, 36px);
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+    margin: 7px 0;
+
+    color: var(--fav-light-maroon);
+
+}
+
+.fav-now-playing p {
+
+    color: var(--fav-brown);
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =====================================
+   16. PROGRESS BAR
+===================================== */
+
+.fav-progress-area {
+
+    margin: 20px 0 15px;
+
+}
+
+.favourites-page #fav-progress,
+.favourites-page #fav-volume {
+
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    display: block;
+
+    width: 100%;
+    height: 4px;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #b99a6d;
+
+    cursor: pointer;
+
+}
+
+#fav-progress::-webkit-slider-thumb,
+#fav-volume::-webkit-slider-thumb {
+
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    width: 13px;
+    height: 13px;
+
+    border-radius: 50%;
+
+    background: var(--fav-light-maroon);
+
+    border: 1px solid var(--fav-gold);
+
+}
+
+#fav-progress::-moz-range-thumb,
+#fav-volume::-moz-range-thumb {
+
+    width: 13px;
+    height: 13px;
+
+    border-radius: 50%;
+
+    background: var(--fav-light-maroon);
+
+    border: 1px solid var(--fav-gold);
+
+}
+
+.fav-time {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 10px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    color: var(--fav-brown);
+
+}
+
+
+/* =====================================
+   17. PLAY, PAUSE AND SKIP BUTTONS
+===================================== */
+
+.fav-player-buttons {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin: 15px 0 20px;
+
+}
+
+.favourites-page .fav-skip {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 0;
+
+    border: 1px solid #b99a6d;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: var(--fav-light-maroon);
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+.favourites-page .fav-play-button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    padding: 0;
+
+    background: var(--fav-light-maroon);
+
+    border: 2px solid var(--fav-gold);
+
+    border-radius: 50%;
+
+    color: var(--fav-cream);
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    box-shadow: 0 4px 10px #65432e33;
+
+}
+
+.favourites-page .fav-skip:hover,
+.favourites-page .fav-play-button:hover {
+
+    background: var(--fav-gold);
+
+    color: var(--fav-dark);
+
+    transform: scale(1.06);
+
+}
+
+
+/* =====================================
+   18. VOLUME CONTROL
+===================================== */
+
+.fav-volume-control {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    color: var(--fav-brown);
+
+    font-size: 13px;
+
+}
+
+.fav-volume-control > span {
+
+    font-size: 19px;
+
+}
+
+.favourites-page #fav-volume {
+
+    width: 100px;
+
+}
+
+.fav-status {
+
+    min-height: 20px;
+
+    text-align: center;
+
+    color: var(--fav-dark-gold);
+
+    font-size: 12px;
+
+    font-style: italic;
+
+    margin: 15px 0 20px;
+
+}
+
+
+/* =====================================
+   19. PLAYLIST
+===================================== */
+
+.fav-playlist {
+
+    border-top: 1px solid #b99a6d;
+
+    padding-top: 15px;
+
+}
+
+.fav-playlist-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--fav-dark-gold);
+
+    margin-bottom: 12px;
+
+}
+
+.favourites-page .fav-song {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    margin-bottom: 6px;
+
+    border: 1px solid #b99a6d;
+
+    border-radius: 0;
+
+    background: #f2e5ca;
+
+    color: var(--fav-light-maroon);
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+}
+
+.fav-song-number {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    color: var(--fav-dark-gold);
+
+}
+
+.fav-song-title {
+
+    flex: 1;
+
+    font-size: 16px;
+
+}
+
+.fav-song-icon {
+
+    font-size: 13px;
+
+    color: var(--fav-dark-gold);
+
+}
+
+.favourites-page .fav-song:hover {
+
+    background: #dcc5a0;
+
+}
+
+.favourites-page .fav-song.active {
+
+    background: var(--fav-light-maroon);
+
+    color: var(--fav-cream);
+
+    border-color: var(--fav-gold);
+
+}
+
+.fav-song.active .fav-song-number,
+.fav-song.active .fav-song-icon {
+
+    color: var(--fav-gold);
+
+}
+
+
+/* =====================================
+   20. SECTION QUOTES
+===================================== */
+
+.fav-section-quote {
+
+    margin: 25px auto 0;
+
+    color: var(--fav-gold);
+
+    font-style: italic;
+
+    font-size: 16px;
+
+    text-align: center;
+
+}
+
+
+/* =====================================
+   21. BOOKS AND FILMS
+===================================== */
+
+.fav-three {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 850px;
+
+    margin: auto;
+
+}
+
+.fav-paper-card {
+
+    min-width: 0;
+
+    padding: 12px;
+
+    background: var(--fav-cream);
+
+    border: 1px solid var(--fav-gold);
+
+    color: var(--fav-light-maroon);
+
+    box-shadow: 0 8px 18px #18040433;
+
+    transition: 0.3s ease;
+
+}
+
+.fav-paper-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px #18040466;
+
+}
+
+.fav-poster {
+
+    width: 100%;
+
+    aspect-ratio: 2 / 3;
+
+    overflow: hidden;
+
+    background: #d3bb97;
+
+    border: 1px solid #b99a6d;
+
+}
+
+.fav-poster img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+
+}
+
+.fav-paper-card:hover img {
+
+    transform: scale(1.04);
+
+}
+
+.fav-card-content {
+
+    text-align: center;
+
+    padding: 20px 10px 12px;
+
+}
+
+.fav-card-content > span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: var(--fav-dark-gold);
+
+}
+
+.fav-card-content h3 {
+
+    font-size: 24px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+    margin: 10px 0;
+
+    color: var(--fav-light-maroon);
+
+}
+
+.fav-card-content p {
+
+    font-size: 14px;
+
+    color: var(--fav-brown);
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   22. EVERYDAY FAVOURITES
+===================================== */
+
+.fav-life-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 850px;
+
+    margin: auto;
+
+}
+
+.fav-life-card {
+
+    padding: 12px;
+
+    background: var(--fav-cream);
+
+    border: 1px solid var(--fav-gold);
+
+    color: var(--fav-light-maroon);
+
+    transition: 0.3s ease;
+
+}
+
+.fav-life-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 20px #18040455;
+
+}
+
+.fav-life-card > img {
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+    background: #d3bb97;
+
+    border: 1px solid #b99a6d;
+
+}
+
+
+/* =====================================
+   23. MISSING IMAGE PLACEHOLDER
+===================================== */
+
+.fav-image-placeholder {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 100px;
+
+    background: linear-gradient(
+        135deg,
+        #d8c09b,
+        #e6d3b1
+    );
+
+    color: var(--fav-brown);
+
+    font-size: 13px;
+
+    font-style: italic;
+
+    text-align: center;
+
+    padding: 15px;
+
+}
+
+.fav-life-card > .fav-image-placeholder {
+
+    aspect-ratio: 16 / 9;
+
+}
+
+.fav-record-label .fav-image-placeholder {
+
+    min-height: 0;
+
+    background: var(--fav-light-maroon);
+
+    color: var(--fav-gold);
+
+    font-size: 11px;
+
+    padding: 4px;
+
+}
+
+
+/* =====================================
+   24. CLOSING SECTION
+===================================== */
+
+.favourites-page .fav-ending {
+
+    max-width: 850px;
+
+    margin: 30px auto 45px;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+}
+
+.fav-ending-star {
+
+    color: var(--fav-gold);
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+
+}
+
+.fav-ending h2 {
+
+    font-size: clamp(32px, 5vw, 50px);
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    color: var(--fav-cream);
+
+    margin-bottom: 20px;
+
+}
+
+.fav-ending-text {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: var(--fav-beige);
+
+    font-size: 18px;
+
+    font-style: italic;
+
+    line-height: 1.9;
+
+}
+
+
+/* =====================================
+   25. PREVIOUS AND NEXT CHAPTER
+===================================== */
+
+.fav-chapters {
+
+    display: grid;
+
+    grid-template-columns: 1fr auto 1fr;
+
+    align-items: center;
+
+    gap: 25px;
+
+    max-width: 1250px;
+
+    margin: 20px auto 0;
+
+}
+
+.fav-chapter-link {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    min-height: 110px;
+
+    padding: 22px 25px;
+
+    background: var(--fav-light-maroon);
+
+    border: 1px solid var(--fav-gold);
+
+    color: var(--fav-cream);
+
+    transition: 0.3s ease;
+
+}
+
+.fav-chapter-link span {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--fav-gold);
+
+}
+
+.fav-chapter-link strong {
+
+    font-size: 25px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+}
+
+.fav-chapter-link:hover {
+
+    background: var(--fav-gold);
+
+    color: var(--fav-dark);
+
+}
+
+.fav-chapter-link:hover span {
+
+    color: var(--fav-dark);
+
+}
+
+.fav-next {
+
+    text-align: right;
+
+}
+
+.fav-chapter-number {
+
+    color: var(--fav-gold);
+
+    font-size: 14px;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================
+   26. FOOTER
+===================================== */
+
+.favourites-page .fav-footer {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    background: var(--fav-dark);
+
+    border-top: 1px solid var(--fav-gold);
+
+    padding: 42px 25px 45px;
+
+    color: var(--fav-cream);
+
+}
+
+.fav-footer-links {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+    font-size: 15px;
+
+    color: var(--fav-gold);
+
+}
+
+.fav-footer-links a {
+
+    color: var(--fav-cream);
+
+    transition: 0.3s ease;
+
+}
+
+.fav-footer-links a:hover {
+
+    color: var(--fav-gold);
+
+}
+
+.fav-footer h2 {
+
+    font-size: 36px;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    margin: 15px 0;
+
+}
+
+.fav-footer-tagline {
+
+    font-size: 22px;
+
+    font-style: italic;
+
+    margin-bottom: 20px;
+
+}
+
+.fav-footer-course {
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+
+}
+
+.fav-footer-author {
+
+    font-size: 18px;
+
+    margin-bottom: 18px;
+
+}
+
+.fav-footer-copyright {
+
+    color: var(--fav-gold);
+
+    font-size: 17px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================
+   27. BACK TO TOP BUTTON
+===================================== */
+
+#fav-up {
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    z-index: 999;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 45px;
+    height: 45px;
+
+    padding: 0;
+
+    background: var(--fav-light-maroon);
+
+    border: 1px solid var(--fav-gold);
+
+    border-radius: 50%;
+
+    color: var(--fav-gold);
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+#fav-up:hover {
+
+    background: var(--fav-gold);
+
+    color: var(--fav-dark);
+
+}
+
+#fav-up[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* =====================================
+   28. TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1050px) {
+
+    .favourites-page .fav-main {
+
+        width: 92%;
+
+    }
+
+    .fav-player {
+
+        gap: 25px;
+
+        padding: 30px;
+
+    }
+
+    .fav-three {
+
+        gap: 18px;
+
+    }
+
+}
+
+
+/* =====================================
+   29. MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 700px) {
+
+    .favourites-page .fav-main {
+
+        padding-top: 20px;
+        padding-bottom: 40px;
+
+    }
+
+    .fav-top {
+
+        margin-bottom: 20px;
+
+        gap: 10px;
+
+    }
+
+    .fav-back {
+
+        font-size: 12px;
+
+        padding: 10px 15px;
+
+    }
+
+    .fav-page-label {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .favourites-page .fav-hero {
+
+        padding: 55px 22px;
+
+    }
+
+    .fav-hero h1 {
+
+        font-size: clamp(36px, 8vw, 55px);
+
+    }
+
+    .fav-label {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .fav-description {
+
+        font-size: 16px;
+
+    }
+
+    .fav-small {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .fav-corner {
+
+        font-size: 20px;
+
+    }
+
+    .fav-corner.tl,
+    .fav-corner.bl {
+
+        left: 15px;
+
+    }
+
+    .fav-corner.tr,
+    .fav-corner.br {
+
+        right: 15px;
+
+    }
+
+    .fav-ornament span {
+
+        width: 55px;
+
+    }
+
+    .fav-player {
+
+        grid-template-columns: 1fr;
+
+        padding: 25px;
+
+        gap: 30px;
+
+    }
+
+    .fav-turntable {
+
+        max-width: 350px;
+
+    }
+
+    .fav-controls {
+
+        width: 100%;
+
+    }
+
+    .fav-three {
+
+        gap: 12px;
+
+    }
+
+    .fav-paper-card {
+
+        padding: 7px;
+
+    }
+
+    .fav-card-content {
+
+        padding: 12px 5px;
+
+    }
+
+    .fav-card-content h3 {
+
+        font-size: 18px;
+
+    }
+
+    .fav-card-content p {
+
+        font-size: 12px;
+
+    }
+
+    .fav-life-grid {
+
+        gap: 15px;
+
+    }
+
+    .fav-ending-text {
+
+        font-size: 16px;
+
+    }
+
+    .fav-chapters {
+
+        gap: 10px;
+
+    }
+
+    .fav-chapter-link {
+
+        min-height: 90px;
+
+        padding: 15px 12px;
+
+    }
+
+    .fav-chapter-link span {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .fav-chapter-link strong {
+
+        font-size: 19px;
+
+    }
+
+    .fav-chapter-number {
+
+        font-size: 11px;
+
+    }
+
+    .fav-footer h2 {
+
+        font-size: 30px;
+
+    }
+
+    .fav-footer-tagline {
+
+        font-size: 18px;
+
+    }
+
+    .fav-footer-course {
+
+        font-size: 16px;
+
+    }
+
+    .fav-footer-author,
+    .fav-footer-copyright {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+/* =====================================
+   30. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .fav-player {
+
+        padding: 20px;
+
+    }
+
+    .fav-three {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .fav-life-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .fav-chapters {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .fav-chapter-number {
+
+        grid-column: 1 / -1;
+
+        grid-row: 1;
+
+        margin-bottom: 8px;
+
+    }
+
+    .fav-previous {
+
+        grid-column: 1;
+
+        grid-row: 2;
+
+    }
+
+    .fav-next {
+
+        grid-column: 2;
+
+        grid-row: 2;
+
+    }
+
+    #fav-up {
+
+        right: 15px;
+        bottom: 15px;
+
+        width: 40px;
+        height: 40px;
+
+    }
+
+}
+
+
+/* =====================================
+   31. REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .favourites-page *,
+    .favourites-page *::before,
+    .favourites-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+/* FIX EVERYDAY FAVOURITES CARD */
+
+.favourites-page .fav-life-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.favourites-page .fav-life-card {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    padding: 12px;
+    background: #f2e5ca;
+    border: 1px solid #c4a16b;
+    overflow: hidden;
+}
+
+.favourites-page .fav-life-card > img,
+.favourites-page .fav-life-card > .fav-image-placeholder {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid #b99a6d;
+}
+
+.favourites-page .fav-life-card .fav-card-content {
+    position: static;
+    width: 100%;
+    height: auto;
+    flex: 1;
+    padding: 20px 15px;
+    background: #f2e5ca;
+    text-align: center;
+}
+
+.favourites-page .fav-life-card h3 {
+    color: #481c18;
+    margin: 10px 0;
+    font-size: 24px;
+}
+
+.favourites-page .fav-life-card p {
+    color: #65432e;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .favourites-page .fav-life-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* BOOK GENRE */
+
+.favourites-page .fav-card-content .fav-genre {
+
+    font-size: 11px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #986338;
+
+    border-top: 1px solid #c4a16b;
+
+    padding-top: 12px;
+    margin-top: 15px;
+
+}
+
+/* =====================================
+   VINTAGE CLOSING CARD
+===================================== */
+
+.favourites-page .fav-ending {
+
+    position: relative;
+
+    max-width: 950px;
+
+    margin: 25px auto 55px;
+
+    padding: 45px 55px;
+
+    background: linear-gradient(
+        135deg,
+        #f7ebd3,
+        #e6d3b1,
+        #f2e5ca
+    );
+
+    border: 1px solid #c4a16b;
+
+    outline: 1px solid #986338;
+
+    outline-offset: -9px;
+
+    box-shadow: 0 10px 25px #18040444;
+
+    text-align: center;
+
+    overflow: hidden;
+
+}
+
+
+/* CORNER DECORATIONS */
+
+.fav-ending-corner {
+
+    position: absolute;
+
+    color: #986338;
+
+    font-size: 25px;
+
+}
+
+.ending-tl {
+
+    top: 15px;
+    left: 22px;
+
+}
+
+.ending-tr {
+
+    top: 15px;
+    right: 22px;
+
+}
+
+.ending-bl {
+
+    bottom: 15px;
+    left: 22px;
+
+}
+
+.ending-br {
+
+    bottom: 15px;
+    right: 22px;
+
+}
+
+
+/* MAIN DECORATION */
+
+.favourites-page .fav-ending-star {
+
+    color: #986338;
+
+    font-size: 30px;
+
+    letter-spacing: 8px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* SMALL HEADING */
+
+.favourites-page .fav-ending .fav-label {
+
+    color: #986338;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* MAIN TITLE */
+
+.favourites-page .fav-ending h2 {
+
+    color: #481c18;
+
+    font-size: clamp(30px, 4vw, 45px);
+
+    font-style: italic;
+
+    font-weight: normal;
+
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* DESCRIPTION */
+
+.favourites-page .fav-ending-text {
+
+    max-width: 680px;
+
+    margin: auto;
+
+    color: #65432e;
+
+    font-size: 17px;
+
+    font-style: italic;
+
+    line-height: 1.9;
+
+}
+
+
+/* GOLD ORNAMENT */
+
+.favourites-page .fav-ending .fav-ornament {
+
+    color: #986338;
+
+    margin: 22px auto;
+
+}
+
+.favourites-page .fav-ending .fav-ornament span {
+
+    background: #986338;
+
+}
+
+
+/* FINAL NOTE */
+
+.fav-ending-note {
+
+    color: #986338;
+
+    font-size: 15px;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .favourites-page .fav-ending {
+
+        padding: 40px 25px;
+
+        margin: 20px auto 35px;
+
+    }
+
+    .favourites-page .fav-ending-text {
+
+        font-size: 15px;
+
+    }
+
+    .fav-ending-corner {
+
+        font-size: 18px;
+
+    }
+
+    .fav-ending-note {
+
+        font-size: 13px;
+
+    }
+
+}
+
+/* REMOVE EXTRA INNER BORDER — TULIPS ONLY */
+
+.fav-life-grid > .fav-life-card:last-child
+.fav-life-card {
+
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+
+}
+
+.fav-life-grid > .fav-life-card:last-child
+.fav-card-content {
+
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+}
+
+.fav-life-grid > .fav-life-card:last-child::before,
+.fav-life-grid > .fav-life-card:last-child::after {
+
+    border: none !important;
+    outline: none !important;
+
+}
+
+/* FIX FAVOURITES FOOTER SPACING ONLY */
+
+.favourites-page footer.simple-footer .simple-footer-links {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 20px !important;
+    margin-bottom: 25px !important;
+}
+
+.favourites-page footer.simple-footer .simple-footer-links a {
+    font-family: Georgia, serif !important;
+    font-size: 15px !important;
+    color: #c4a16b !important;
+}
+
+.favourites-page footer.simple-footer h2 {
+    margin: 0 0 20px !important;
+}
+
+.favourites-page footer.simple-footer .simple-footer-tagline {
+    margin: 0 0 25px !important;
+}
+
+.favourites-page footer.simple-footer .simple-footer-copyright {
+    margin: 0 !important;
+}
+/* REMOVE FLOATING BACK TO TOP BUTTONS */
+
+#backToTop,
+#back-to-top,
+#exp-back-to-top,
+#skills-back-to-top,
+#skill-back-to-top,
+#sk-back-to-top,
+#gal-back-to-top,
+#fav-back-to-top,
+button[aria-label="Back to top" i] {
+    display: none !important;
+}
