@@ -1,0 +1,759 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | My Universe</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+
+<body class="gallery-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="gal-navbar">
+
+        <a href="portfolio%20interface.html" class="gal-logo">
+            ✧ My Universe
+        </a>
+
+        <button class="gal-menu-toggle" id="gal-menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="gal-nav-links" id="gal-nav-links">
+            <a href="portfolio%20interface.html">Home</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="family.html">Family</a>
+            <a href="education.html">Education</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="contact.html">Contact</a>
+            <a href="reflection.html">Reflection</a>
+            <a href="site map.html">Site Map</a>
+        </nav>
+
+    </header>
+
+    <main class="gal-main">
+
+        <!-- BACK TO HOME -->
+
+        <div class="gal-top-bar">
+
+            <a href="portfolio%20interface.html" class="gal-back-home">
+                <span>←</span>
+                Back to Home
+                <span>✧</span>
+            </a>
+
+            <span class="gal-collection-label">
+                THE MEMORY COLLECTION / 06
+            </span>
+
+        </div>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="gal-hero">
+
+            <div class="gal-hero-content">
+
+                <span class="gal-eyebrow">
+                    MY UNIVERSE — CHAPTER 06
+                </span>
+
+                <div class="gal-hero-stars">✧ ⋄ ✦</div>
+
+                <h1>Through<br>My <em>Lens.</em></h1>
+
+                <div class="gal-ornament">
+                    ───── ✧ ─────
+                </div>
+
+                <p>
+                    A collection of moments, familiar faces,
+                    beautiful places and memories that deserve
+                    to be remembered.
+                </p>
+
+                <a href="#photo-archive" class="gal-explore-btn">
+                    Explore My Memories ↓
+                </a>
+
+            </div>
+
+            <div class="gal-polaroid-display">
+
+                <div class="gal-polaroid gal-polaroid-one">
+
+                    <img src="gallery image.jpg"
+                         alt="A favourite memory">
+
+                    <p>Moments in time.</p>
+
+                </div>
+
+                <div class="gal-polaroid gal-polaroid-two">
+
+                    <img src="gallery image 2.jpg"
+                         alt="A treasured photograph">
+
+                    <p>Forever remembered.</p>
+
+                </div>
+
+                <span class="gal-floating-star gal-star-one">✧</span>
+                <span class="gal-floating-star gal-star-two">✦</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MARQUEE -->
+
+        <div class="gal-marquee">
+
+            <div class="gal-marquee-track">
+
+                <span>
+                    ✦ MEMORIES IN MOTION &nbsp; ⋄ &nbsp;
+                    MOMENTS WORTH KEEPING &nbsp; ⋄ &nbsp;
+                    THROUGH MY LENS &nbsp; ⋄ &nbsp;
+                    THE ART OF REMEMBERING &nbsp; ⋄ &nbsp;
+                </span>
+
+                <span aria-hidden="true">
+                    ✦ MEMORIES IN MOTION &nbsp; ⋄ &nbsp;
+                    MOMENTS WORTH KEEPING &nbsp; ⋄ &nbsp;
+                    THROUGH MY LENS &nbsp; ⋄ &nbsp;
+                    THE ART OF REMEMBERING &nbsp; ⋄ &nbsp;
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO ARCHIVE -->
+
+        <section class="gal-archive" id="photo-archive">
+
+            <div class="gal-section-heading">
+
+                <span class="gal-section-number">
+                    01 / THE PHOTO ARCHIVE
+                </span>
+
+                <h2>Fragments of My Life.</h2>
+
+                <div class="gal-ornament">
+                    ───── ✧ ☆ ✧ ─────
+                </div>
+
+                <p>
+                    A collection of people, places and moments
+                    worth remembering.
+                </p>
+
+            </div>
+
+
+            <!-- CATEGORY FILTER -->
+
+            <div class="gal-filters">
+
+                <button class="gal-filter active"
+                        data-filter="all" aria-pressed="true">
+                    All Memories
+                </button>
+
+                <button class="gal-filter"
+                        data-filter="personal" aria-pressed="false">
+                    Personal
+                </button>
+
+                <button class="gal-filter"
+                        data-filter="family" aria-pressed="false">
+                    Family
+                </button>
+
+                <button class="gal-filter"
+                        data-filter="friends" aria-pressed="false">
+                    Friends
+                </button>
+
+                <button class="gal-filter"
+                        data-filter="campus" aria-pressed="false">
+                    Campus
+                </button>
+
+                <button class="gal-filter" data-filter="leisure">
+    Life &amp; Leisure
+</button>
+
+            </div>
+
+
+            <!-- PHOTO COUNTER -->
+
+            <div class="gal-archive-info">
+
+                <span>✧ THE PERSONAL COLLECTION</span>
+
+                <span id="gal-photo-count" aria-live="polite">
+                    10 PHOTOGRAPHS
+                </span>
+
+            </div>
+
+
+            <!-- NEW EDITORIAL GRID -->
+
+            <div class="gal-photo-grid" id="gal-photo-grid">
+
+
+                <!-- PERSONAL PHOTO 01 -->
+
+                <article class="gal-photo-card"
+                         data-category="personal">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="myself image 2.jpg"
+                             alt="Personal memory"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>PERSONAL / 01</span>
+                        <h3>A Moment of Me.</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- PERSONAL PHOTO 02 -->
+
+                <article class="gal-photo-card"
+                         data-category="personal">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="personal image 3.jpg"
+                             alt="A personal photograph"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>PERSONAL / 02</span>
+                        <h3>Simply Myself.</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- FAMILY PHOTO 01 -->
+
+                <article class="gal-photo-card"
+                         data-category="family">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="family image 1.jpg"
+                             alt="Family memory"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>FAMILY / 01</span>
+                        <h3>Where I Belong.</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- FAMILY PHOTO 02 -->
+
+                <article class="gal-photo-card"
+                         data-category="family">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="family image 5.jpg"
+                             alt="A moment with family"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>FAMILY / 02</span>
+                        <h3>Home in a Frame.</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- DECORATIVE DIVIDER -->
+
+                <div class="gal-grid-divider">
+
+                    <span></span>
+
+                    <p>✧ MOMENTS WORTH KEEPING ✧</p>
+
+                    <span></span>
+
+                </div>
+
+
+                <!-- FRIENDS PHOTO 01 -->
+
+                <article class="gal-photo-card gal-featured"
+                         data-category="friends">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="friends image 1.jpg"
+                             alt="A memory with friends"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>FRIENDS / 01</span>
+                        <h3>Good Company.</h3>
+                        <p>Meet my best friend, Eisya</p>
+                    </div>
+
+                </article>
+
+
+                <!-- FRIENDS PHOTO 02 -->
+
+                <article class="gal-photo-card gal-featured"
+                         data-category="friends">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="friends image 2.jpg"
+                             alt="A treasured friendship memory"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>FRIENDS / 02</span>
+                        <h3>Unforgettable Moments.</h3>
+                        <p>The people behind the laughter.</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DECORATIVE DIVIDER -->
+
+                <div class="gal-grid-divider">
+
+                    <span></span>
+                    <p>✧ ☆ ✧</p>
+                    <span></span>
+
+                </div>
+
+
+                <!-- CAMPUS PHOTO 01 -->
+
+                <article class="gal-photo-card"
+                         data-category="campus">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="campus image 1.jpg"
+                             alt="Campus life"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>CAMPUS / 01</span>
+                        <h3>Campus Diaries.</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- CAMPUS PHOTO 02 -->
+
+                <article class="gal-photo-card"
+                         data-category="campus">
+
+                    <button class="gal-photo-button"
+                            type="button">
+
+                        <img src="campus image 3.jpg"
+                             alt="University memories"
+                             loading="lazy">
+
+                        <span class="gal-photo-overlay">
+                            ⤢ View Photo
+                        </span>
+
+                    </button>
+
+                    <div class="gal-photo-caption">
+                        <span>CAMPUS / 02</span>
+                        <h3>Days to Remember.</h3>
+                    </div>
+
+                </article>
+
+
+               <!-- LIFE & LEISURE PHOTO 1 -->
+
+<article class="gal-photo-card" data-category="leisure">
+
+    <button type="button" class="gal-photo-button">
+
+        <img src="life and leisure 1.jpg"
+             alt="My concert experience">
+
+        <span class="gal-photo-overlay">
+            ⤢ View Photo
+        </span>
+
+    </button>
+
+    <div class="gal-photo-caption">
+
+        <p>LIFE &amp; LEISURE / 01</p>
+
+        <h3>Lost in the Music.</h3>
+
+    </div>
+
+</article>
+
+
+<!-- LIFE & LEISURE PHOTO 2 -->
+
+<article class="gal-photo-card" data-category="leisure">
+
+    <button type="button" class="gal-photo-button">
+
+        <img src="life and leisure 2.jpg"
+             alt="A memorable concert experience">
+
+        <span class="gal-photo-overlay">
+            ⤢ View Photo
+        </span>
+
+    </button>
+
+    <div class="gal-photo-caption">
+
+        <p>LIFE &amp; LEISURE / 02</p>
+
+        <h3>A Night to Remember.</h3>
+
+    </div>
+
+</article>
+
+
+            </div>
+
+        </section>
+
+
+      <!-- BEYOND THE MEMORIES -->
+
+<section class="gal-stories" id="memory-stories">
+
+    <div class="gal-section-heading">
+
+        <span class="gal-section-number">
+            02 / THE UNTOLD STORIES
+        </span>
+
+        <h2>Beyond the Memories.</h2>
+
+        <div class="gal-ornament">
+            ───── ✧ ☆ ✧ ─────
+        </div>
+
+        <p>
+            A reflection on the moments, people and stories
+            behind every captured memory.
+        </p>
+
+    </div>
+
+    <div class="gal-stories-grid">
+
+        <!-- STORY 01 -->
+
+        <article class="gal-story-card">
+
+            <span class="gal-story-chapter">
+                CHAPTER I — ✧
+            </span>
+
+            <span class="gal-story-decoration">❝</span>
+
+            <h3>Behind the Photographs.</h3>
+
+            <div class="gal-story-ornament">
+                ───── ⋄ ─────
+            </div>
+
+            <p>
+                Every photograph holds a story that goes beyond
+                what the eyes can see. From meaningful friendships
+                and family moments to university experiences,
+                each photograph represents a different chapter
+                of my life. These memories reflect the people,
+                places and experiences that have shaped who
+                I am today.
+            </p>
+
+            <span class="gal-story-ending">✧</span>
+
+        </article>
+
+
+        <!-- STORY 02 -->
+
+        <article class="gal-story-card">
+
+            <span class="gal-story-chapter">
+                CHAPTER II — ✧
+            </span>
+
+            <span class="gal-story-decoration">❝</span>
+
+            <h3>The Stories We Keep.</h3>
+
+            <div class="gal-story-ornament">
+                ───── ⋄ ─────
+            </div>
+
+            <p>
+                Life is filled with moments that we wish could
+                last a little longer. Through these photographs,
+                I am reminded to appreciate both extraordinary
+                experiences and the beauty of ordinary days.
+                As time passes, these memories become treasured
+                pieces of a journey that continues to unfold.
+            </p>
+
+            <span class="gal-story-ending">✧</span>
+
+        </article>
+
+    </div>
+
+    <div class="gal-stories-ending">
+
+        <p>
+            Captured in photographs, treasured in memories.
+        </p>
+
+        <span>✧ ⋄ ✧</span>
+
+    </div>
+
+</section>
+
+
+        <!-- CLOSING QUOTE -->
+
+        <section class="gal-quote">
+
+            <span>✧</span>
+
+            <h2>Some moments never fade.</h2>
+
+            <p>
+                Time moves forward, but memories stay with us.
+            </p>
+
+            <div class="gal-ornament">
+                ───── ✧ ☆ ✧ ─────
+            </div>
+
+        </section>
+
+
+        <!-- PREVIOUS & NEXT CHAPTER -->
+
+<div class="standard-chapters">
+
+    <a href="skills.html" class="standard-chapter-link">
+        <span>PREVIOUS CHAPTER</span>
+        <strong>← Skills</strong>
+    </a>
+
+    <div class="standard-chapter-number">
+        ✧ 06 / 10 ✧
+    </div>
+
+    <a href="favourites.html" class="standard-chapter-link standard-next">
+        <span>NEXT CHAPTER</span>
+        <strong>Favourites →</strong>
+    </a>
+
+</div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="simple-footer">
+
+    <div class="simple-footer-links">
+
+        <a href="portfolio%20interface.html">
+            ← Back to Home
+        </a>
+
+        <span>✧</span>
+
+        <a href="#">
+            Back to Top ↑
+        </a>
+
+    </div>
+
+    <h2>My Universe ✧</h2>
+
+    <p class="simple-footer-tagline">
+        Made with love &amp; stardust.
+    </p>
+
+    <p class="simple-footer-copyright">
+        © 2026 Sharifah Husna. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+    <!-- IMAGE POP-UP -->
+
+    <dialog class="gal-modal" id="gal-image-modal">
+
+        <button class="gal-modal-close"
+                id="gal-image-close"
+                aria-label="Close image">
+            ×
+        </button>
+
+        <div class="gal-image-viewer">
+
+            <button class="gal-modal-arrow"
+                    id="gal-prev-image"
+                    aria-label="Previous image">
+                ❮
+            </button>
+
+            <img id="gal-modal-image" alt="Gallery photograph">
+
+            <button class="gal-modal-arrow"
+                    id="gal-next-image"
+                    aria-label="Next image">
+                ❯
+            </button>
+
+        </div>
+
+        <h3 id="gal-modal-caption"></h3>
+
+        <p id="gal-modal-counter"></p>
+
+    </dialog>
+
+
+    <!-- VIDEO POP-UP -->
+
+    <dialog class="gal-modal gal-video-modal"
+            id="gal-video-modal">
+
+        <button class="gal-modal-close"
+                id="gal-video-close"
+                aria-label="Close video">
+            ×
+        </button>
+
+        <h3 id="gal-video-title"></h3>
+
+        <video id="gal-modal-video"
+               controls
+               playsinline>
+        </video>
+
+    </dialog>
+
+
+    <!-- BACK TO TOP -->
+
+    <button class="gal-back-to-top"
+            id="gal-back-to-top"
+            aria-label="Back to top">
+        ↑
+    </button>
+
+    <script src="gallery.js"></script>
+
+</body>
+</html>
